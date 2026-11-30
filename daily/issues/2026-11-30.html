@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제30호 (2026-11-30)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 11월 30일 월요일</span><span>제30호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Gemini 4 Carbon 도입 가격, 오늘(11월 30일)로 종료: 12월 1일부터 입출력 단가 2배</h2>
+    <p class="deck">새로 공개된 주요 모델은 이번 조사에서 확인하지 못했다. 대신 11월 10일 정식 출시된 Gemini 4 Carbon의 도입 가격이 오늘 끝난다는 점을 짚는다.</p>
+    <div class="body">
+      <p>Google 발표에 따르면 Carbon은 11월 30일까지 입력 100만 토큰당 2달러, 출력 10달러(Gemini 4 Argon과 같은 값)로 제공되고, 이후에는 입력 4달러, 출력 20달러가 된다. 모델 자체는 11월 15일 호에서 다뤘으므로 여기서는 가격 변화만 다룬다.</p>
+      <p>Google은 에이전트 코딩 벤치마크 CursorBench 4.0 등에서 1위라고 밝혔고, 안전성 면에서 공격 시도당 침해율이 Argon의 3.1%에서 0.8%로 내려갔다고 했다. 모두 Google이 제시한 수치이며 독립 검증은 확인하지 못했다.</p>
+      <p>참고로 일부 2차 요약은 Carbon 공개를 11월 29~30일로 적었지만, Google 원문의 날짜는 11월 10일이다. 한편 Z.ai의 GLM-5.5는 이달 출시 예정이었으나 아직 나오지 않았다는 보도가 있다(뉴스레터 인용, 원문 미확인).</p>
+      <p class="src">출처 <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/">Google 블로그</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-11-24">11/24</time><span>Nam-Shub v2.0 (프롬프트 인젝션 분류기, 비공개)<small>Milgram</small></span></li>
+      <li><time datetime="2026-11-23">11/23</time><span>GLM-5.4 (가중치는 추후)<small>Z.ai</small></span></li>
+      <li><time datetime="2026-11-20">11/20</time><span>Inkling 2 Mini (가중치 공개)<small>Thinking Machines</small></span></li>
+      <li><time datetime="2026-11-20">11/20</time><span>Hy4 (가중치 공개)<small>Tencent</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>Qwen4-Max<small>Alibaba Qwen</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>GPT-6.2 Astra / Sol<small>OpenAI</small></span></li>
+      <li><time datetime="2026-11-12">11/12</time><span>Inkling 2 Small (가중치 공개)<small>Thinking Machines</small></span></li>
+      <li><time datetime="2026-11-10">11/10</time><span class="hl">Gemini 4 Carbon (정식 공개)<small>Google DeepMind</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">11월 24일 이후 새 모델은 목록에 없었다. Carbon은 Google 원문 기준이고 나머지는 ThursdAI 목록(2차)이라 날짜와 공개 범위를 원문에서 확인하지 못했다. 출처 <a href="https://thursdai.news/releases/2026-11">ThursdAI</a></p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위</h3><p>12월 TIOBE 지수는 아직 나오지 않았고, 가장 최근 것은 11월 지수(Java가 C++를 앞서고 Go가 Rust를 10위권 밖으로 밀었다는 제목의 기사)다. 기사 본문은 열람하지 못해 세부 수치는 미확인이다.</p><p class="src">출처 <a href="https://www.techrepublic.com/article/news-tiobe-november-2026-java-overtakes-cpp/">TechRepublic</a>(제목만 확인)</p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>Python <code>3.16.0a2</code> (알파, python.org 표기 11월 10일)</li></ul><p class="src">검색 결과에서 확인한 항목이 이것뿐이다. Node.js·Rust·Kotlin의 새 릴리스는 확인하지 못했다. <a href="https://www.python.org/downloads/release/python-3160a2/">python.org</a></p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/elementalsouls/Claude-BugHunter"><i>elementalsouls/</i>Claude-BugHunter</a><p>버그 사냥·외부 레드팀용 Claude Code 스킬 묶음(스킬 85개, 슬래시 명령 16개). 오늘 하루 스타 +1,221.</p><div class="rs"><span class="bar"><i style="--w:9"></i></span><span class="sv">2.9만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/obra/superpowers"><i>obra/</i>superpowers</a><p>에이전트 스킬 프레임워크와 소프트웨어 개발 방법론.</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">33.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/HKUDS/CLI-Anything"><i>HKUDS/</i>CLI-Anything</a><p>소프트웨어를 CLI로 감싸 에이전트가 쓸 수 있게 하고 CLI 허브를 제공한다.</p><div class="rs"><span class="bar"><i style="--w:21"></i></span><span class="sv">6.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/jingyaogong/minimind"><i>jingyaogong/</i>minimind</a><p>64M 파라미터 LLM을 약 2시간에 처음부터 학습시키는 프로젝트.</p><div class="rs"><span class="bar"><i style="--w:22"></i></span><span class="sv">7.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cursor/plugins"><i>cursor/</i>plugins</a><p>Cursor 플러그인 사양과 공식 플러그인 모음.</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">2.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/firecrawl/firecrawl"><i>firecrawl/</i>firecrawl</a><p>검색·스크래핑·550여 데이터 제공자를 한 API로 쓰게 하는 에이전트용 데이터 인프라.</p><div class="rs"><span class="bar"><i style="--w:65"></i></span><span class="sv">21.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/nginx/nginx"><i>nginx/</i>nginx</a><p>NGINX 오픈소스 웹 서버 공식 저장소.</p><div class="rs"><span class="bar"><i style="--w:10"></i></span><span class="sv">3.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/openvinotoolkit/openvino"><i>openvinotoolkit/</i>openvino</a><p>AI 추론을 최적화·배포하는 오픈소스 툴킷.</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">1.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cathrynlavery/diagram-design"><i>cathrynlavery/</i>diagram-design</a><p>코딩 에이전트용 다이어그램 스킬. 52종을 독립 실행형 HTML·SVG로 만든다.</p><div class="rs"><span class="bar"><i style="--w:23"></i></span><span class="sv">7.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mvanhorn/last30days-skill"><i>mvanhorn/</i>last30days-skill</a><p>Reddit·X·YouTube·HN 등을 조사해 요약하는 에이전트 스킬.</p><div class="rs"><span class="bar"><i style="--w:23"></i></span><span class="sv">7.7만</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (11월 30일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-11-20">11월 20일</time><div><h4>Anthropic, IPO 마감 발표</h4><p>뉴스 목록의 최신 글이다. 이후 새 공지는 목록에서 확인하지 못했다. 이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-11-09">11월 9일</time><div><h4>Claude Fable 5.2와 Mythos 5.2 공개</h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-11-25">11월 25일</time><div><h4><a href="https://www.anthropic.com/research/migrating-api-to-rust">Migrating our Messages API to Rust</a><span class="tag">엔지니어링</span></h4><p>목록의 최신 글이며 이전 호에서 다뤘다. 25일 이후 새 글은 없었다.</p></div></li>
+      <li><time datetime="2026-11-23">11월 23일</time><div><h4><a href="https://www.anthropic.com/research/working-with-ai">Working with AI</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-11-17">11월 17일</time><div><h4><a href="https://www.anthropic.com/research/claude-black-hole-physics">Claude solves two open problems in the physics of black holes</a><span class="tag">과학</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-11-16">11월 16일</time><div><h4><a href="https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines">Updating our coordinated vulnerability disclosure policy timelines</a><span class="tag">엔지니어링</span></h4><p>제목과 날짜만 목록에서 확인했고(목록 분류는 Frontier Red Team) 본문은 미확인.</p></div></li>
+      <li><time datetime="2026-11-13">11월 13일</time><div><h4><a href="https://www.anthropic.com/research/building-strong-safety-evaluations">Building strong safety evaluations</a><span class="tag">엔지니어링</span></h4><p>제목과 날짜만 확인했고 본문은 미확인.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 제품 소식은 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>TSMC, 에이전트용 AI Design Kit</h3><p>2차 요약(DEV Community)에 따르면 TSMC는 유럽 OIP 워크숍에서 공정 정보와 설계 방법론을 AI 에이전트용으로 묶은 AI Design Kit을 소개했다. 기존 공정 설계 키트를 대체하지 않고 보완하며, 첫 지원 노드는 A14다.</p><ul class="bul"><li><b>효율</b> 디지털 설계 효율 3~5배 향상은 TSMC 주장이며 PPA 수치는 공개되지 않았다고 한다.</li><li><b>일정</b> A14 PDK 0.9 버전은 11월 말까지 고객에게 공개, 양산은 2028년 말 목표</li></ul><p class="src">TSMC 원문은 열람하지 못했다. <a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k">DEV Community (2차)</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>GLM-5.5, 출시 지연 보도</h3><p>한 뉴스레터가 로이터 보도를 인용해, Z.ai가 이달 내놓겠다던 GLM-5.5가 아직 나오지 않았고 증류 방지 장치 문제가 일부 원인이라는 관계자 발언이 있다고 전했다. 로이터 원문은 확인하지 못했다.</p><p class="src"><a href="https://samonai.substack.com/p/ai-brief-november-29-2026">Sam on AI (2차, 검색 요약)</a></p></div>
+      <div><h3>Cursor 클라우드 에이전트 협업(미확인)</h3><p>2차 요약은 Cursor가 Slack·Jira·GitHub 등에서 여러 팀원이 한 클라우드 에이전트를 함께 조종하게 했다고 적었다. Cursor 변경 내역에서는 해당 항목을 찾지 못해 미확인이다.</p><p class="src"><a href="https://cursor.com/changelog">Cursor Changelog</a></p></div>
+      <div><h3>에이전트 코드 과잉 수정 측정 연구</h3><p>2차 요약에 따르면 Microsoft Research는 Copilot CLI 궤적 7,660건을 분석해, 에이전트 패치가 개발자 패치보다 중앙값 기준 2.33배 많은 줄을 바꿨다고 밝혔다. 논문 원문은 열람하지 못했다.</p><p class="src"><a href="https://dev.to/hiroki-ii-ai/ai-daily-digest-november-30-2026-gemini-4-carbon-opens-wide-cursor-agents-go-multiplayer-and-1d1k">DEV Community (2차)</a></p></div>
+      <div><h3>트렌딩 1위는 이번에도 Claude-BugHunter</h3><p>Claude Code 스킬 묶음이 하루 +1,221 스타로 가장 많이 늘었다. 상위 10개 구성은 어제와 같고 순서만 달라졌다.</p><p class="src"><a href="https://github.com/trending">GitHub</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 11월 30일에 웹 검색으로 수집한 보도를 한국어로 정리한 제30호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
