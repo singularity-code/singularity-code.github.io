@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제33호 (2026-12-04)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 4일 금요일</span><span>제33호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Anthropic, Claude 이용자 2,000명 웰빙 연구 공개: 얼마나 쓰느냐보다 어떻게 쓰느냐</h2>
+    <p class="deck">12월 2일 올라온 연구에서 Claude.ai 사용량과 웰빙 사이에는 거의 관계가 없었고, 의도를 갖고 쓰는지가 더 큰 차이를 보였다. 이번 조사에서 새로 공개된 AI 모델은 확인하지 못했다.</p>
+    <div class="body">
+      <p>Anthropic은 2026년 3월 Claude.ai 이용자 약 2,000명을 대상으로 설문, AI 인터뷰, 사용 지표를 묶어 조사했고, 2,192명의 3월 응답자 가운데 624명이 9월 후속 설문에 참여했다. 응답자의 70%는 삶이 잘 흘러간다고 답했고, AI에 대한 태도는 80%가 긍정적이었다.</p>
+      <p>6개월 사이 '역량' 점수는 5점 만점에서 4.21에서 4.12로 소폭 내렸고 18~24세는 0.27 내렸다. 다만 Claude 사용 변화로는 이 하락이 설명되지 않았다고 한다. 의도성은 자기 이해(r=0.36), 관계(r=0.29)와 양의 상관을 보였고, AI 덕분에 능력이 늘었다고 느끼면 웰빙이 높고 체념하듯 쓰면 낮았다. Claude Code는 사용 시간이 길수록 삶의 만족도와 역량 점수가 높게 나왔다.</p>
+      <p>글은 스스로 한계를 밝힌다. 상관관계 연구라 인과를 말할 수 없고, 자발적으로 참여한 활성 이용자만 포함하며, 비교 집단이 없고, 자체 설계 척도의 신뢰도(Cronbach's alpha 0.60~0.69)가 낮거나 중간 수준이다. 개발사 자체 연구이며 독립 검증은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/research/wellbeing-ai-use">Anthropic Research</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-11-24">11/24</time><span>Nam-Shub v2.0 (비공개)<small>Milgram</small></span></li>
+      <li><time datetime="2026-11-23">11/23</time><span>GLM-5.4 (가중치는 추후)<small>Z.ai</small></span></li>
+      <li><time datetime="2026-11-20">11/20</time><span class="hl">Inkling 2 Mini (Apache 2.0, 가중치 공개)<small>Thinking Machines</small></span></li>
+      <li><time datetime="2026-11-20">11/20</time><span>Hy4 가중치 (자체 라이선스)<small>Tencent</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>Qwen4-Max<small>Alibaba Qwen</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>GPT-6.2 Astra / Sol<small>OpenAI</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>Clairic · Clairic Flash<small>Cloudflare</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">ThursdAI 11월 목록 기준이며 11월 24일 이후 항목은 없었다(2차 출처). 출처 <a href="https://thursdai.news/releases/2026-11">ThursdAI</a></p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위</h3><p>새 TIOBE 발표는 이번 조사에서 확인하지 못했다.</p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>이번 호에 새로 확인한 릴리스는 없다. Node.js 26.14.0·24.23.0 LTS(11월 30일), Rust 1.100.1(11월 27일)은 이전 호에서 다뤘다.</li><li><b>Node.js 27.0.0 알파</b> 최신 빌드는 11월 26일 <code>27.0.0-alpha.0.2.0</code></li></ul><p class="src"><a href="https://nodejs.org/en/blog/release">Node.js</a>, <a href="https://blog.rust-lang.org/">Rust 블로그</a></p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/elementalsouls/Claude-BugHunter"><i>elementalsouls/</i>Claude-BugHunter</a><p>버그 헌팅과 외부 레드팀 작업용 Claude Code 스킬 묶음</p><div class="rs"><span class="bar"><i style="--w:10"></i></span><span class="sv">3.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/obra/superpowers"><i>obra/</i>superpowers</a><p>에이전트용 스킬 프레임워크이자 소프트웨어 개발 방법론</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">33.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/HKUDS/CLI-Anything"><i>HKUDS/</i>CLI-Anything</a><p>모든 소프트웨어를 CLI로 에이전트 친화적으로 만들겠다는 프로젝트</p><div class="rs"><span class="bar"><i style="--w:21"></i></span><span class="sv">7.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/jingyaogong/minimind"><i>jingyaogong/</i>minimind</a><p>64M 파라미터 LLM을 약 두 시간에 처음부터 학습</p><div class="rs"><span class="bar"><i style="--w:23"></i></span><span class="sv">7.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cursor/plugins"><i>cursor/</i>plugins</a><p>Cursor 플러그인 규격과 공식 플러그인</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">2.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/firecrawl/firecrawl"><i>firecrawl/</i>firecrawl</a><p>AI 에이전트를 웹의 지식 계층에 연결</p><div class="rs"><span class="bar"><i style="--w:65"></i></span><span class="sv">21.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/nginx/nginx"><i>nginx/</i>nginx</a><p>NGINX 오픈소스 공식 저장소</p><div class="rs"><span class="bar"><i style="--w:10"></i></span><span class="sv">3.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/openvinotoolkit/openvino"><i>openvinotoolkit/</i>openvino</a><p>AI 추론 최적화·배포 오픈소스 툴킷</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">1.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cathrynlavery/diagram-design"><i>cathrynlavery/</i>diagram-design</a><p>코딩 에이전트용 다이어그램 디자인 스킬, 54종 지원</p><div class="rs"><span class="bar"><i style="--w:23"></i></span><span class="sv">7.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mvanhorn/last30days-skill"><i>mvanhorn/</i>last30days-skill</a><p>Reddit·X·YouTube·HN·웹에서 주제를 조사하는 에이전트 스킬</p><div class="rs"><span class="bar"><i style="--w:24"></i></span><span class="sv">7.9만</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 상위 10개 구성은 이전 호와 같고 스타 수만 조금 달라졌다. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 4일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-02">12월 2일</time><div><h4>포스트 양자 암호 전환 공동 성명</h4><p>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle가 서명했다. NIST 포스트 양자 암호(PQC) 알고리즘으로 가능한 한 빨리 옮기라는 미국 정부 지침을 지지한다는 내용이며 구체적인 기한은 없다. <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">원문</a></p></div></li>
+      <li><time datetime="2026-11-20">11월 20일</time><div><h4>Anthropic, IPO 마감 발표</h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-04">12월 3일</time><div><h4><a href="https://www.anthropic.com/research/2026-midterms">Looking back on the 2026 midterms</a><span class="tag">정렬</span></h4><p>글에 따르면 투표일 Claude.ai 미국 소비자 대화의 약 9.6%가 정치, 약 5.3%가 선거·투표 관련이었다. 선거 주간 대화의 약 70%는 정보 요청이었고, 누구를 찍을지 묻는 비율은 약 0.2%였다. 선거 무결성 정책 위반으로 분류된 대화는 선거 전주 약 0.002%였고 수백 개 계정을 차단했다고 한다. 분류 태그는 목록에서 불분명해 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-02">12월 2일</time><div><h4><a href="https://www.anthropic.com/research/wellbeing-ai-use">Wellbeing and AI use: A study of 2,000 Claude users</a><span class="tag">경제</span></h4><p>이번 호 헤드라인에서 다뤘다. 목록상 분류는 Societal Impacts다.</p></div></li>
+      <li><time datetime="2026-11-25">11월 25일</time><div><h4><a href="https://www.anthropic.com/research/migrating-api-to-rust">Migrating our Messages API to Rust</a><span class="tag">엔지니어링</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-11-23">11월 23일</time><div><h4><a href="https://www.anthropic.com/research/working-with-ai">Working with AI</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 제품 소식은 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>포스트 양자 암호, 업계 8곳 공동 성명</h3><p>12월 2일 주요 빅테크와 AI 기업이 NIST PQC 알고리즘 전환을 서두르자는 성명에 이름을 올렸다. 기한은 제시되지 않았다.</p><p class="src"><a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">Anthropic</a></p></div>
+      <div><h3>미국 중간선거와 Claude</h3><p>Anthropic은 Claude가 투표일에 TurboVote 링크와 AP 실시간 개표 결과를 보여 줬다고 밝혔다. 수치는 모두 자사 집계다.</p><p class="src"><a href="https://www.anthropic.com/research/2026-midterms">Anthropic Research</a></p></div>
+      <div><h3>GLM-5.4 가중치는 아직</h3><p>ThursdAI는 Z.ai의 GLM-5.4(11월 23일) 가중치를 안전성 평가 뒤 공개하겠다고 했다고 적었다. 이후 공개 소식은 찾지 못했다(2차 출처).</p><p class="src"><a href="https://thursdai.news/releases/2026-11">ThursdAI</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 4일에 웹 검색으로 수집한 보도를 한국어로 정리한 제33호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
