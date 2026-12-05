@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제34호 (2026-12-05)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 5일 토요일</span><span>제34호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Anthropic "사전학습 손실만으로는 AI 속도 조절 어렵다"… OpenAI 제안에 공개 반론</h2>
+    <p class="deck">12월 4일 Jared Kaplan이 올린 글은 OpenAI 수석 과학자가 제안한 '사전학습 손실' 공동 지표에 대해, 목표에는 동의하지만 손실 하나로는 부족하다고 주장한다. 이번 조사에서 새로 공개된 AI 모델은 확인하지 못했다.</p>
+    <div class="body">
+      <p>글은 OpenAI의 Jakub Pachocki가 사전학습 손실 추이를 공개하며 랩 사이의 공통 속도 지표로 쓰자고 한 데 대한 응답이다. Anthropic은 자사 손실 추이를 함께 그렸지만 각 랩이 자기 코드베이스로 측정하므로 척도가 직접 비교되지는 않는다고 밝힌다.</p>
+      <p>핵심 주장은 손실과 실제 능력이 어긋난다는 것이다. 글에 따르면 Claude 3.5·3.6·3.7 Sonnet은 손실이 거의 같은데 자체 능력 지수(AECI)는 130, 133, 140으로 달랐고, GPT-4o와 o1도 손실은 약 0.904로 비슷하지만 지수는 127과 142.5였다. 강화학습으로 늘어난 능력은 손실에 드러나지 않고, 손실은 학습 방식으로 조작될 수 있으며, 손실에 상한을 두면 오히려 강화학습 쪽으로 쏠릴 수 있다는 논지다. 대안으로 사후학습 능력 지수, 회피 능력, AI의 AI 연구 가속 정도를 함께 추적하자고 제안한다.</p>
+      <p>정렬 감사 점수가 사전학습 모델이 클수록 낮아졌다는 대목(Haiku 5.5 3.19, Sonnet 5.5 3.10, Opus 5.5 2.79, Fable 5.2 2.67)은 저자 스스로 정황 증거일 뿐이라고 한다. 감사 실행 조건이 동일하지 않았고, 두 랩의 그림도 같은 조건의 비교가 아니다. 개발사 자체 지표와 자체 분석이며 독립 검증은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic Research</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-11-24">11/24</time><span>Nam-Shub v2.0 (비공개)<small>Milgram</small></span></li>
+      <li><time datetime="2026-11-23">11/23</time><span>GLM-5.4 (가중치는 추후)<small>Z.ai</small></span></li>
+      <li><time datetime="2026-11-20">11/20</time><span class="hl">Inkling 2 Mini (Apache 2.0, 가중치 공개)<small>Thinking Machines</small></span></li>
+      <li><time datetime="2026-11-20">11/20</time><span>Hy4 가중치 (자체 라이선스)<small>Tencent</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>Qwen4-Max<small>Alibaba Qwen</small></span></li>
+      <li><time datetime="2026-11-19">11/19</time><span>GPT-6.2 Astra / Sol<small>OpenAI</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">이전 호의 ThursdAI 11월 목록 기준. 12월 목록 페이지는 열리지 않았고 검색에서도 12월 공개 모델은 확인하지 못했다. 출처 <a href="https://thursdai.news/releases/2026-11">ThursdAI</a></p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위</h3><p>새 TIOBE 발표는 이번 조사에서 확인하지 못했다.</p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>이번 호에 새로 확인한 릴리스는 없다. Node.js 26.14.0·24.23.0 LTS(11월 30일), Rust 1.100.1(11월 27일)은 이전 호에서 다뤘다.</li></ul><p class="src"><a href="https://nodejs.org/en/blog/release">Node.js</a>, <a href="https://blog.rust-lang.org/">Rust 블로그</a></p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/mattpocock/skills"><i>mattpocock/</i>skills</a><p>작성자의 개인 환경에서 가져온 AI 에이전트용 엔지니어링 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">34.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/bitcoin/bitcoin"><i>bitcoin/</i>bitcoin</a><p>Bitcoin Core 참조 노드 소프트웨어의 통합·스테이징 트리</p><div class="rs"><span class="bar"><i style="--w:27"></i></span><span class="sv">9.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/thesysdev/openui"><i>thesysdev/</i>openui</a><p>생성형 UI 오픈 표준 제안</p><div class="rs"><span class="bar"><i style="--w:5"></i></span><span class="sv">1.7만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/andrewyng/openworker"><i>andrewyng/</i>openworker</a><p>페이지에 설명이 없어 미확인</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">2.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/Universidade-Livre/ciencia-da-computacao"><i>Universidade-Livre/</i>ciencia-da-computacao</a><p>포르투갈어로 독학하는 컴퓨터 과학 학습 경로</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">2.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/ravindu644/Droidspaces-OSS"><i>ravindu644/</i>Droidspaces-OSS</a><p>Android·Linux에서 리눅스 배포판 전체를 돌리는 가벼운 LXC류 컨테이너 런타임</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">3.1k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/BitterSecurity/Decepticon"><i>BitterSecurity/</i>Decepticon</a><p>레드팀 작업용 자율 AI 해킹 에이전트</p><div class="rs"><span class="bar"><i style="--w:2"></i></span><span class="sv">7.2k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/Infisical/infisical"><i>Infisical/</i>infisical</a><p>시크릿·인증서·접근 권한·AI 에이전트 ID를 관리하는 오픈소스 플랫폼</p><div class="rs"><span class="bar"><i style="--w:9"></i></span><span class="sv">3.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cursor/plugins"><i>cursor/</i>plugins</a><p>Cursor 플러그인 규격과 공식 플러그인</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">2.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/ChromeDevTools/chrome-devtools-mcp"><i>ChromeDevTools/</i>chrome-devtools-mcp</a><p>코딩 에이전트가 Chrome DevTools를 쓰게 해 주는 MCP</p><div class="rs"><span class="bar"><i style="--w:18"></i></span><span class="sv">6.1만</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 5일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-02">12월 2일</time><div><h4>포스트 양자 암호 전환 공동 성명</h4><p>이전 호에서 다뤘다. 뉴스 목록의 가장 최근 제목 있는 글이다. 목록에는 12월 5일자 제목 없는 항목이 보였으나 내용은 확인하지 못했다. <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">원문</a></p></div></li>
+      <li><time datetime="2026-11-20">11월 20일</time><div><h4>Anthropic, IPO 마감 발표</h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-04">12월 4일</time><div><h4><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a><span class="tag">정렬</span></h4><p>이번 호 헤드라인에서 다뤘다. 목록에 분류가 없어 태그는 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-03">12월 3일</time><div><h4><a href="https://www.anthropic.com/research/2026-midterms">Looking back on the 2026 midterms</a><span class="tag">정렬</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-12-02">12월 2일</time><div><h4><a href="https://www.anthropic.com/research/wellbeing-ai-use">Wellbeing and AI use: A study of 2,000 Claude users</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다. 목록상 분류는 Societal Impacts다.</p></div></li>
+      <li><time datetime="2026-11-25">11월 25일</time><div><h4><a href="https://www.anthropic.com/research/migrating-api-to-rust">Migrating our Messages API to Rust</a><span class="tag">엔지니어링</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 제품 소식은 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>손실은 같아도 능력은 다르다</h3><p>Anthropic 글이 든 사례로, 손실이 거의 같은 GPT-4o와 o1의 능력 지수는 127과 142.5로 벌어졌다. 지수는 Anthropic 내부 버전이다.</p><p class="src"><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic Research</a></p></div>
+      <div><h3>외부 평가자 상주 제안</h3><p>같은 글은 랩 내부 자료에 직원 수준으로 접근하는 외부 평가자를 두자고 제안한다. Dario Amodei가 낸, 앞서가는 내부 모델의 AI 연구 투입을 일정 일수 늦추자는 안도 보완책으로 언급한다.</p><p class="src"><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic Research</a></p></div>
+      <div><h3>트렌딩 1위는 에이전트 스킬 모음</h3><p>mattpocock/skills가 34.0만 스타로 트렌딩 맨 위에 올랐다. 최근 호들의 에이전트 스킬 저장소 흐름이 이어진다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 5일에 웹 검색으로 수집한 보도를 한국어로 정리한 제34호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
