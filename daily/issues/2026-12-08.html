@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제37호 (2026-12-08)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 8일 화요일</span><span>제37호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Anthropic 무작위 실험: 코딩 에이전트를 2개월 무료로 줘도 사회과학자의 논문 수·질은 뚜렷이 늘지 않았다</h2>
+    <p class="deck">12월 7일 Anthropic이 Claude Code를 사회과학 연구자에게 무작위로 제공한 실험 결과를 공개했다. 시작한 프로젝트는 늘었지만 제출·게재 논문의 증가는 통계적으로 유의하지 않았다.</p>
+    <div class="body">
+      <p>연구는 미국·캐나다의 정량 사회과학자 중 코딩 에이전트를 쓰지 않던 960명 가운데 400명에게 2026년 3월부터 두 달간 Claude Max(Claude Code 포함)를 무료로 주고, 560명을 대조군으로 두었다. 이미 에이전트를 쓰던 248명은 무작위 배정에서 빼고 설문에만 포함했다. 6개월 시점 응답률은 처치군 82%, 대조군 79%였다.</p>
+      <p>처치군은 데이터 정리, 분석, 강건성 검증, 수정 작업에 AI를 더 많이 썼고 대조군보다 경험적 프로젝트를 14% 더 시작했다. 그러나 제출·게재한 논문은 약 4% 늘어난 데 그쳐 유의하지 않았고, 논문 품질(+0.02 SD)과 투입 노력(+0.05 SD)도 차이가 없었다. 10월 기준 정기 사용자는 처치군 46%, 대조군 27%였다.</p>
+      <p>반면 스스로 일찍 도입한 집단은 논문 27% 증가, 품질 +0.28 SD로 높았지만 무작위 배정이 아니어서 인과로 해석할 수 없다. 저자들은 데이터 확보와 글쓰기가 병목이라는 응답이 많았고 아이디어 병목은 약 15%에 그쳤다고 전한다. 품질 평가를 Claude Opus 5.5 자동 채점기가 맡았고 결과 상당수가 자기 보고이며 저자 일부가 Anthropic 소속이라는 점은 저자들도 한계로 적었다. 독립 재현은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/research/social-science-rct">Anthropic Research</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-04">12/4</time><span class="hl">Qwen4-35B-A3B (오픈 웨이트)<small>Alibaba</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Chronos-3<small>Amazon</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>Molmo 3 (오픈)<small>Ai2</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MedGemma 2 (오픈 모델군)<small>Google</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MAI-Transcribe-2.5 (프리뷰)<small>Microsoft</small></span></li>
+      <li><time datetime="2026-12-02">12/2</time><span>MolmoWeb 2 (오픈)<small>Ai2</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://aireleasetracker.com/latest?x=1">AI Release Tracker</a>. 이번 조사에서 12월 5일 이후 새로 공개된 모델은 확인하지 못해 이전 호 목록을 줄여 다시 실었다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위</h3><p>새 TIOBE 발표는 이번 조사에서 확인하지 못했다.</p></div>
+      <div><h3>새 릴리스</h3><p>이번 호에 새로 확인한 언어·런타임 릴리스는 없다.</p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/bitcoin/bitcoin"><i>bitcoin/</i>bitcoin</a><p>Bitcoin Core의 통합·스테이징 트리</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">9.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/unslothai/unsloth"><i>unslothai/</i>unsloth</a><p>LLM·확산 모델을 로컬에서 실행하고 학습시키는 UI</p><div class="rs"><span class="bar"><i style="--w:89"></i></span><span class="sv">8.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/Niko1221/Strata"><i>Niko1221/</i>Strata</a><p>Intel·AMD·Nvidia·Apple 칩에서 대형 모델을 돌리는 원클릭 설치 도구</p><div class="rs"><span class="bar"><i style="--w:62"></i></span><span class="sv">5.7만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/lukasz-madon/awesome-remote-job"><i>lukasz-madon/</i>awesome-remote-job</a><p>원격 근무 채용 정보와 자료 모음</p><div class="rs"><span class="bar"><i style="--w:59"></i></span><span class="sv">5.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/Infisical/infisical"><i>Infisical/</i>infisical</a><p>시크릿·인증서·접근 권한·AI 에이전트를 보호하는 오픈소스 플랫폼</p><div class="rs"><span class="bar"><i style="--w:36"></i></span><span class="sv">3.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/jundot/omlx"><i>jundot/</i>omlx</a><p>Apple Silicon용 LLM 추론 서버, 연속 배치와 SSD 캐시 지원</p><div class="rs"><span class="bar"><i style="--w:27"></i></span><span class="sv">2.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/thesysdev/openui"><i>thesysdev/</i>openui</a><p>생성형 UI 오픈 표준 제안</p><div class="rs"><span class="bar"><i style="--w:23"></i></span><span class="sv">2.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/magnitudedev/magnitude"><i>magnitudedev/</i>magnitude</a><p>모델을 GPU·RAM·SSD에 나눠 일반 PC에서 돌리는 추론 엔진</p><div class="rs"><span class="bar"><i style="--w:13"></i></span><span class="sv">1.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/RinDig/icm-architect"><i>RinDig/</i>icm-architect</a><p>프로세스나 문제를 ICM 워크스페이스로 바꿔 주는 에이전트 스킬</p><div class="rs"><span class="bar"><i style="--w:10"></i></span><span class="sv">9.2k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/jesdga95/basalt"><i>jesdga95/</i>basalt</a><p>NVIDIA Blackwell GPU에 맞춘 로컬 추론 엔진</p><div class="rs"><span class="bar"><i style="--w:5"></i></span><span class="sv">4.2k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 8일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-05">12월 5일</time><div><h4>Anthropic·OpenAI 암호 관련 공동 성명</h4><p>이전 호 헤드라인에서 다뤘다. 뉴스 목록에는 12월 8일자 항목도 있으나 제목과 링크가 보이지 않아 내용은 확인하지 못했다.</p><p class="src"><a href="https://www.anthropic.com/news/joint-statement-cryptography">원문</a></p></div></li>
+      <li><time datetime="2026-11-09">11월 9일</time><div><h4>Claude Fable 5.2, Claude Mythos 5.2 소개</h4><p>뉴스 목록에서 확인한 제목이며 이번 조사에서 본문은 열어 보지 않았다.</p><p class="src"><a href="https://www.anthropic.com/news">뉴스 목록</a></p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-07">12월 7일</time><div><h4><a href="https://www.anthropic.com/research/social-science-rct">Can coding agents accelerate social science?</a><span class="tag">경제</span></h4><p>이번 호 헤드라인에서 다뤘다. 목록상 분류는 Economics다.</p></div></li>
+      <li><time datetime="2026-12-04">12월 4일</time><div><h4><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier</a><span class="tag">정렬</span></h4><p>이전 호에서 다뤘다. 목록에 분류가 없어 태그는 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-03">12월 3일</time><div><h4><a href="https://www.anthropic.com/research/2026-midterms">Looking back on the 2026 midterms</a><span class="tag">정렬</span></h4><p>이전 호에서 다뤘다. 목록에 분류가 없어 태그는 임의로 붙였다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>도입은 빨라지는 중</h3><p>같은 연구에서 처치를 받지 않은 대조군의 코딩 에이전트 정기 사용률도 3월 20%, 7월 28%, 10월 40%로 올랐다. 경제학자는 39%에서 72%로 가장 높았다.</p><p class="src"><a href="https://www.anthropic.com/research/social-science-rct">Anthropic Research</a></p></div>
+      <div><h3>무료 이후에도 쓰는 사람</h3><p>무료 기간이 끝난 뒤 처치군의 31%가 Claude Max를 유료로 이어 갔고 대조군은 14%였다. 연구진은 응답자가 Claude 계정을 공개했다는 점이 도입률을 부풀렸을 수 있다고 적었다.</p><p class="src"><a href="https://www.anthropic.com/research/social-science-rct">Anthropic Research</a></p></div>
+      <div><h3>트렌딩에 로컬 추론 도구 다수</h3><p>Strata, unsloth, omlx, magnitude, basalt 등 모델을 자기 기기에서 돌리는 도구가 트렌딩 상위권에 여럿 올랐다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 8일에 웹 검색으로 수집한 보도를 한국어로 정리한 제37호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
