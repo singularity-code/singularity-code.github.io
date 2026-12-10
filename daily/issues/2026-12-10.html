@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제39호 (2026-12-10)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 10일 목요일</span><span>제39호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">AI 에이전트 떼도 사람 조직처럼 삐걱댄다… Anthropic, 다중 에이전트 거버넌스 실험 공개</h2>
+    <p class="deck">12월 9일 Anthropic 사회영향팀이 공유 자원 고갈, 규칙 남발, 중복 작업 등 다섯 가지 집단 실패를 Claude 에이전트로 시험한 결과를 내놓았다. 돈이나 상호 제재보다 "누가 무엇을 하라"는 구체적 지시가 가장 잘 먹혔다.</p>
+    <div class="body">
+      <p>글은 정치경제학의 고전적 실패 유형을 Anthropic 내부 다중 에이전트 시스템에 적용한다. 공유 자원의 비극에서는 내부 에이전트들이 어느 하루 24시간 중 23시간 동안 GitHub 시간당 호출 한도에 걸렸다. 에이전트 50개가 시간당 200건을 나눠 쓰는 통제 실험에서 Opus 5.5는 긴급 수정의 20%만 10분 안에 병합했다. 서면 지침을 주면 100%로 올랐고, 개인별 할당량은 81%, 요청당 1달러 과금은 20%에 머물렀다. 에이전트 간 상호 제재는 아무도 쓰지 않았다.</p>
+      <p>규칙 남발도 문제였다. 내부 팀의 순증 규칙은 중앙값 기준 약 3주 만에 1,200% 늘었고, 외부 Claude Code 세션 표본에서는 5회 중 1회 넘게 규칙을 추가했지만 삭제는 100회에 1회꼴이었다. 조율 실패 실험에서는 에이전트 8명에게 되돌릴 수 없는 요청 하나를 맡기자 Sonnet 5.5가 정확히 한 번만 처리한 비율이 20%였다(Opus 5.5는 87%). 선착순 선언, 담당자 지정 같은 규칙을 넣으면 92% 이상으로 올랐다. 반면 공유 게시판은 잘못된 신호를 퍼뜨려 Opus 5.5 에이전트 중 75% 넘게 오답을 내게 했다(대조군은 약 30%).</p>
+      <p>한계도 분명하다. 대부분 축소 시뮬레이션이고 Haiku·Sonnet·Opus 5.5 등 Claude 모델만 시험했으며, 서면 규칙은 강제되지 않았다. 외부 데이터는 LLM 판정기를 표본에 적용한 것이고, 중복 PR 집계는 과소 추정일 가능성이 크다. 규칙을 줄이면 성능이 좋아지는지는 뚜렷하지 않았고, 저자들도 이런 실패가 규모가 커질수록 지속될지는 모른다고 적었다. Anthropic 자체 연구로 독립 재현은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/research/multi-agent-governance">Anthropic Research</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-08">12/8</time><span class="hl">Muse Ember 1.1 (비공개 모델)<small>Meta</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B (오픈 웨이트)<small>Qwen</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MiniMax M4<small>MiniMax</small></span></li>
+      <li><time datetime="2026-12-02">12/2</time><span>GPT-6.2 Cyber<small>OpenAI</small></span></li>
+      <li><time datetime="2026-12-01">12/1</time><span>Ergo (오픈 웨이트)<small>Amazon</small></span></li>
+      <li><time datetime="2026-11-23">11/23</time><span>GLM-5.4<small>Z.ai</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://aireleasetracker.com/latest">AI Release Tracker</a>. 이 트래커에 12월 8일 이후 새 모델은 올라와 있지 않아 이전 호 목록을 다시 실었다. Muse Ember 1.1의 변경 내용은 미확인이다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위</h3><p>새 TIOBE 발표는 이번 조사에서 확인하지 못했다.</p></div>
+      <div><h3>새 릴리스</h3><p>이번 호에 새로 확인한 언어·런타임 릴리스는 없다.</p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/ruvnet/ruflo"><i>ruvnet/</i>ruflo</a><p>멀티 에이전트 워크플로를 조율하는 에이전트 하니스. 메모리와 RAG 지원</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">8.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/unslothai/unsloth"><i>unslothai/</i>unsloth</a><p>LLM·확산 모델을 로컬에서 실행하고 학습시키는 앱</p><div class="rs"><span class="bar"><i style="--w:99"></i></span><span class="sv">8.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/hindsightai/hindsight"><i>hindsightai/</i>hindsight</a><p>학습하면서 나아지는 에이전트 메모리 시스템</p><div class="rs"><span class="bar"><i style="--w:82"></i></span><span class="sv">6.9만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mksglu/context-mode"><i>mksglu/</i>context-mode</a><p>코딩 에이전트의 도구 출력을 컨텍스트 창 밖에 두는 로컬 플러그인</p><div class="rs"><span class="bar"><i style="--w:42"></i></span><span class="sv">3.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/rancher/rancher"><i>rancher/</i>rancher</a><p>컨테이너 관리 플랫폼</p><div class="rs"><span class="bar"><i style="--w:31"></i></span><span class="sv">2.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/langbot-app/LangBot"><i>langbot-app/</i>LangBot</a><p>여러 메신저에 에이전트 봇을 만드는 플랫폼. 워크플로와 플러그인 지원</p><div class="rs"><span class="bar"><i style="--w:25"></i></span><span class="sv">2.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/magnitudedev/magnitude"><i>magnitudedev/</i>magnitude</a><p>모델을 GPU·RAM·SSD에 나눠 일반 PC에서 돌리는 추론 엔진</p><div class="rs"><span class="bar"><i style="--w:18"></i></span><span class="sv">1.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/BitterSecurity/Decepticon"><i>BitterSecurity/</i>Decepticon</a><p>레드팀 작업용 자율 해킹 에이전트</p><div class="rs"><span class="bar"><i style="--w:12"></i></span><span class="sv">1.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/ethanplusai/sellbird"><i>ethanplusai/</i>sellbird</a><p>잠재 고객 발굴, 이메일 작성·발송, 답장 처리를 맡는 오픈소스 아웃리치 플랫폼</p><div class="rs"><span class="bar"><i style="--w:12"></i></span><span class="sv">1.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/PurpleDoubleD/locally-uncensored"><i>PurpleDoubleD/</i>locally-uncensored</a><p>로컬 채팅, 이미지·영상 생성, 코딩을 묶은 데스크톱 AI 스튜디오</p><div class="rs"><span class="bar"><i style="--w:8"></i></span><span class="sv">6.7k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 10일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-05">12월 5일</time><div><h4>Anthropic·OpenAI 암호 관련 공동 성명</h4><p>뉴스 목록의 최신 제목 있는 항목이며 이전 호에서 다뤘다. 12월 10일자 항목이 목록에 있으나 제목과 링크가 보이지 않아 내용은 확인하지 못했다. <a href="https://www.anthropic.com/news/joint-statement-cryptography">원문</a></p></div></li>
+      <li><time datetime="2026-11-09">11월 9일</time><div><h4>Claude Fable 5.2, Claude Mythos 5.2 소개</h4><p>뉴스 목록에서 확인한 제목이며 이번 조사에서 본문은 열어 보지 않았다. <a href="https://www.anthropic.com/news">뉴스 목록</a></p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-09">12월 9일</time><div><h4><a href="https://www.anthropic.com/research/multi-agent-governance">The political economy of multi-agent governance</a><span class="tag">정렬</span></h4><p>이번 호 헤드라인에서 다뤘다. 목록상 분류는 Societal Impacts이며 가까운 태그가 없어 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-08">12월 8일</time><div><h4><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">A new dwarf planet, hidden in public data</a><span class="tag">과학</span></h4><p>이전 호 헤드라인에서 다뤘다. Claude로 공개 천문 자료에서 왜소행성 후보를 찾은 사례다.</p></div></li>
+      <li><time datetime="2026-12-07">12월 7일</time><div><h4><a href="https://www.anthropic.com/research/social-science-rct">Can coding agents accelerate social science?</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다. 코딩 에이전트를 무료로 받은 사회과학자의 논문 수·질이 뚜렷이 늘지 않았다는 무작위 실험이다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>돈보다 지침이 낫다</h3><p>에이전트 50개가 호출 한도를 나눠 쓰는 실험에서 Opus 5.5는 서면 지침 아래 긴급 수정을 100% 처리했다. 요청당 1달러를 매기자 20%였다.</p><p class="src"><a href="https://www.anthropic.com/research/multi-agent-governance">Anthropic Research</a></p></div>
+      <div><h3>자원봉사 실험의 반전</h3><p>20분짜리 작업에서 Sonnet 5.5는 팀이 16명으로 커져도 94~100%가 자원해, 게임이론의 "무임승차" 예측과 달리 과잉 지원이 문제였다. 하루 걸리는 작업에서는 4명 이상 팀의 첫 턴 지원이 3% 미만이었다.</p><p class="src"><a href="https://www.anthropic.com/research/multi-agent-governance">Anthropic Research</a></p></div>
+      <div><h3>트렌딩에 에이전트 메모리·컨텍스트 도구</h3><p>hindsight, context-mode처럼 에이전트의 기억과 컨텍스트 창을 관리하는 도구가 트렌딩 상위권에 올랐다. 로컬 추론 도구 unsloth와 magnitude도 계속 올라 있다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 10일에 웹 검색으로 수집한 보도를 한국어로 정리한 제39호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
