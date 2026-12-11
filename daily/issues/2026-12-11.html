@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제40호 (2026-12-11)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 11일 금요일</span><span>제40호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">AI 역량 향상 속도, 앞으로 2년은 지난 2년의 두 배?… Anthropic이 자기개선 시나리오 219개를 돌렸다</h2>
+    <p class="deck">12월 10일 Anthropic 연구진은 AI가 차세대 AI 연구를 돕는 되먹임이 역량 향상을 얼마나 빠르게 할지 모델링한 글을 냈다. 대부분의 시나리오에서 2028년 말 지수가 300을 넘는다는 결과다.</p>
+    <div class="body">
+      <p>글은 연구 투입(인력·컴퓨트)의 수확 체감, 아이디어가 갈수록 어려워지는 효과, 연구 자동화의 되먹임, 가장 약한 고리가 전체를 가로막는 효과의 네 요소를 묶은 모델을 쓴다. 성과 지표는 Epoch AI 지수를 Anthropic이 변형한 AECI다. 연구진은 측정하기 어려운 변수를 여러 값으로 바꿔 219개 시나리오를 돌렸고, 대부분에서 향후 2년의 역량 향상이 2026년보다 빠르게 나타났다.</p>
+      <p>컴퓨트 탄력성이 일정한 108개 시나리오 중 44%, 커지는 108개 중 94%, 그리고 "고르지 않은 진전" 3개 중 1개가 2028년 말까지 AECI 300에 닿는다. 연구진은 300이 현재 최전선보다 110점 넘게 높고, 그 격차가 현재와 2019년 GPT-2 사이 격차 이상이라고 설명한다. 이런 추세를 연장하면 AI가 50% 성공률로 해내는 소프트웨어 작업의 길이가 약 1주일 분량에서 10만 년 분량 이상으로 늘어나지만, 글은 이 수치가 벤치마크 외삽으로는 거의 의미가 없다고 스스로 밝힌다.</p>
+      <p>한계도 적혀 있다. AECI는 여러 벤치마크를 합친 지표이고, 코딩·수학의 진전이 다른 영역으로 옮겨 간다는 보장이 없으며, 실험·검증·규제 승인 같은 현실의 병목이 경제적 효과를 늦출 수 있다. 모델은 속도를 늦추는 조치가 없다고 가정하는데, 글은 Anthropic이 다음 최전선 모델의 사전학습을 미루는 등 속도 조절에 나섰다고 언급한다. 저자들은 주관적 판단으로, 추가 조치가 없다면 2028년 말까지 대부분의 인지 과제에서 최고 인간을 크게 넘어설 가능성이 절반보다 높다고 본다. Anthropic 자체 연구이며 독립 재현은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Anthropic Research</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-10">12/10</time><span>QVAC TranscribePsy2 (오픈 웨이트)<small>Tether AI Research</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Nano Banana 3<small>Google</small></span></li>
+      <li><time datetime="2026-12-07">12/7</time><span>Muse Ember 1.1<small>Meta</small></span></li>
+      <li><time datetime="2026-12-07">12/7</time><span>Cohere Transcribe 2 (오픈 웨이트)<small>Cohere</small></span></li>
+      <li><time datetime="2026-12-07">12/7</time><span>Vernier (오픈 웨이트)<small>Ai2</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span class="hl">Qwen4-35B-A3B (오픈 웨이트)<small>Alibaba</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>MiniMax M4<small>MiniMax</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>Molmo 3 (오픈 웨이트)<small>Ai2</small></span></li>
+      <li><time datetime="2026-12-01">12/1</time><span>Amazon Ergo (오픈 웨이트)<small>Amazon</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a>. 오픈 웨이트 여부는 트래커 표기이며, MiniMax M4 등 "미기재" 항목은 확인하지 못했다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>TIOBE 12월 지수: C#이 3% 아래로</h3><p>12월 지수에서 Python이 22.49%로 1위, 이어 C(12.13%), Java(9.39%), C++(8.04%)가 있고 C#은 2.99%다. C#은 4.27%포인트 떨어졌으며 TIOBE는 2019년 2월 이후 처음 3% 아래라고 적었다. Rust는 역대 최고인 9위, PHP는 10위로 10위권에 복귀했고 Dart는 18위다. 올해의 언어는 다음 달 발표되며 현재 C가 가장 유력하다고 한다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>이번 호에 새로 확인한 언어·런타임 릴리스는 없다. 검색에서 12월자 발표를 찾지 못했다.</li></ul><p class="src"><a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/NousResearch/hermes-agent"><i>NousResearch/</i>hermes-agent</a><p>사용자와 함께 적응하며 나아지도록 설계된 AI 에이전트</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">27.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/koala73/worldmonitor"><i>koala73/</i>worldmonitor</a><p>지정학·시장·국가 위험을 보여 주는 실시간 대시보드. REST API와 MCP 서버 제공</p><div class="rs"><span class="bar"><i style="--w:34"></i></span><span class="sv">9.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/hindsightai/hindsight"><i>hindsightai/</i>hindsight</a><p>학습하면서 나아지는 에이전트 메모리 시스템</p><div class="rs"><span class="bar"><i style="--w:26"></i></span><span class="sv">7.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mksglu/context-mode"><i>mksglu/</i>context-mode</a><p>코딩 에이전트의 도구 출력을 컨텍스트 창 밖에 두는 로컬 플러그인</p><div class="rs"><span class="bar"><i style="--w:13"></i></span><span class="sv">3.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/langbot-app/LangBot"><i>langbot-app/</i>LangBot</a><p>Telegram, Slack, Feishu 같은 메신저 안에서 일하는 AI 에이전트 플랫폼</p><div class="rs"><span class="bar"><i style="--w:8"></i></span><span class="sv">2.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/magnitudedev/magnitude"><i>magnitudedev/</i>magnitude</a><p>모델을 GPU·RAM·SSD에 나눠 일반 컴퓨터에서 돌리는 추론 엔진</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">1.7만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/XiaomingX/ai-money-maker-handbook"><i>XiaomingX/</i>ai-money-maker-handbook</a><p>AI 부업으로 추가 수입을 올리는 방법을 다룬 이중 언어 안내서</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">1.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/zed-industries/gpui"><i>zed-industries/</i>gpui</a><p>즉시 모드와 유지 모드 렌더링을 섞은 GPU 가속 Rust UI 프레임워크</p><div class="rs"><span class="bar"><i style="--w:2"></i></span><span class="sv">5.0k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/MiniMax-AI/minimax-code"><i>MiniMax-AI/</i>minimax-code</a><p>비용과 주의력 한도 안에서 좋은 결과를 내는 데 맞춘 코딩 도구</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">3.2k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/forcedotcom/sf-skills"><i>forcedotcom/</i>sf-skills</a><p>Salesforce 앱 개발용으로 큐레이션한 에이전트 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">1.4k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 11일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/news/risk-report-updates">8월 위험 보고서의 정렬·AI R&amp;D 위험 평가 갱신</a></h4><p>정렬 실패에 따른 치명적 위험을 "매우 낮음"에서 "낮음"으로, AI의 연구개발 자동화 위험을 "낮음"에서 "불확실"로 올렸다. 다음 최전선 모델의 사전학습은 1월까지 미뤘다. 단신에 정리했다.</p></div></li>
+      <li><time datetime="2026-12-05">12월 5일</time><div><h4><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic·OpenAI 암호 관련 공동 성명</a></h4><p>이전 호에서 다뤘다. 뉴스 목록에 12월 11일자 항목이 있으나 제목이 보이지 않아 내용은 확인하지 못했다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a><span class="tag">경제</span></h4><p>이번 호 헤드라인에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://institute.anthropic.com/your-thoughts-on-ai">Your thoughts on AI, 2026</a><span class="tag">정렬</span></h4><p>목록상 분류는 Societal Impacts이며 가까운 태그가 없어 임의로 붙였다. 본문은 열어 보지 않아 제목만 전한다.</p></div></li>
+      <li><time datetime="2026-12-09">12월 9일</time><div><h4><a href="https://www.anthropic.com/research/multi-agent-governance">The political economy of multi-agent governance</a><span class="tag">정렬</span></h4><p>이전 호 헤드라인에서 다뤘다. 다중 에이전트의 집단 실패를 시험한 글이다.</p></div></li>
+      <li><time datetime="2026-12-08">12월 8일</time><div><h4><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">A new dwarf planet, hidden in public data</a><span class="tag">과학</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>위험 평가 한 단계 상향</h3><p>Anthropic은 정렬 실패의 치명적 위험을 "낮음"으로 올렸다. 내부 사고 때문이 아니라 최신 모델이 8월 보고서 때보다 훨씬 유능해져 평가의 확신이 줄었기 때문이라고 한다. AI R&amp;D 자동화 위험은 "불확실"로 바뀌었다.</p><p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a></p></div>
+      <div><h3>사전학습 연기와 14일 대기</h3><p>다음 최전선 모델의 사전학습은 1월까지 미뤄졌고 더 늦어질 수 있다. 새 모델을 역량 연구에 쓰기 전 14일을 기다리는 방안도 시험 중이며 바뀔 수 있다. 이번 갱신 대상 모델에는 적용되지 않았다.</p><p class="src"><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic</a></p></div>
+      <div><h3>오픈 웨이트 쏟아진 한 주</h3><p>트래커에는 12월 7일 하루에만 Cohere Transcribe 2, Ai2 Vernier, Krummholz AI의 Atlantic 27B 등이 오픈 웨이트로 올랐다. 대부분 음성·연구용 모델이며 성능은 확인하지 못했다.</p><p class="src"><a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a></p></div>
+      <div><h3>트렌딩은 에이전트 도구 중심</h3><p>hermes-agent, hindsight, context-mode처럼 에이전트 자체와 기억·컨텍스트 관리 도구가 상위권에 올랐다. 로컬 추론 엔진 magnitude도 계속 올라 있다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 11일에 웹 검색으로 수집한 보도를 한국어로 정리한 제40호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
