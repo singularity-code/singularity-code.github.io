@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제42호 (2026-12-12)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 12일 토요일</span><span>제42호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Grafana Labs, 관측성 특화 오픈 웨이트 모델 공개… 27B O11y-1 Flash와 AI 에이전트 심판 모델 Gavel-1</h2>
+    <p class="deck">12월 10일 Grafana Labs가 Apache 2.0 오픈 웨이트의 O11y-1 Flash와 에이전트 대화를 판정하는 Gavel-1 계열을 내놨다. 수치는 모두 Grafana 자체 평가다.</p>
+    <div class="body">
+      <p>O11y-1 Flash는 Qwen3.8-27B를 미세조정한 270억 파라미터 모델로, 오픈소스 관측성 작업용이다. Grafana는 자사 벤치마크에서 점수가 학습 전 64.1%에서 81.3%로 올랐다고 밝혔다. 다만 문서에는 비공개 프리뷰이자 연구·개발용이며, 이번 릴리스에서는 Grafana Cloud와 자체 클라우드 배포를 지원하지 않는다고 적혀 있다.</p>
+      <p>Gavel-1 계열은 AI 에이전트의 대화를 읽고 에이전트가 사용자의 요청대로 일했는지 판정하는 "결정 모델"이다. 가장 큰 Gavel-1은 Grafana Cloud의 Agent Observability에서 비공개 프리뷰로만 제공되고, 5B Gavel-1 Flash와 2B Gavel-1 Nano는 오픈 웨이트다. Grafana는 Gavel-1이 자체 JudgeBench에서 88점으로 이전 모델(66점)보다 22점 높고, Gavel-1 Flash는 Haiku 5.5와 오차 범위 안에서 비슷하면서 비용은 4%라고 주장한다.</p>
+      <p>한계도 있다. Grafana 모델 카드는 Gavel-1 Nano가 신뢰할 만한 합격·불합격 판정기가 아니라고 적었고, 같은 시험에서 Flash는 64점, Nano는 38점이었다. 모든 벤치마크가 Grafana 내부 시험이라 독립 검증은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/">Grafana Labs 보도자료</a>, <a href="https://grafana.com/blog/introducing-gavel-1/">Grafana 블로그</a>, <a href="https://thenewstack.io/grafana-observability-ai-models/">The New Stack</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-10">12/10</time><span class="hl">O11y-1 Flash · Gavel-1 Flash/Nano (오픈 웨이트)<small>Grafana Labs</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>ZAYA1.5-8B-Diffusion (오픈 웨이트)<small>Zyphra</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>Gemini Transcribe 1 · Live 1<small>Google</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>QVAC TranscribePsy2 (오픈 웨이트)<small>Tether AI Research</small></span></li>
+      <li><time datetime="2026-12-09">12/9</time><span>Maximo Atlas 1.6 (프리뷰)<small>Maximo AI</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Nano Banana 3<small>Google</small></span></li>
+      <li><time datetime="2026-12-07">12/7</time><span>Vernier (오픈 웨이트)<small>Ai2</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B (오픈 웨이트)<small>Alibaba</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a>. 오픈 웨이트 여부는 트래커 표기이며, 12월 11일·12일자 항목은 없었다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>TIOBE 12월 지수는 직전 호에서 다뤘고 이번에 새로 나온 순위 발표는 확인하지 못했다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>이번 호에 새로 확인한 언어·런타임 릴리스는 없다. 검색하지 않은 항목은 미확인이다.</li><li>vLLM이 Zyphra ZAYA1.5-8B-Diffusion을 출시 당일(12월 10일) 지원했다. <a href="https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion">vLLM 블로그</a></li></ul></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/DietrichGebert/ponytail"><i>DietrichGebert/</i>ponytail</a><p>AI 에이전트가 불필요한 코드를 쓰지 않는 게으른 시니어 개발자처럼 일하도록 이끄는 도구</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">21.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/koala73/worldmonitor"><i>koala73/</i>worldmonitor</a><p>지정학·시장·국가 위험을 보여 주는 실시간 대시보드. REST API와 MCP 서버 제공</p><div class="rs"><span class="bar"><i style="--w:44"></i></span><span class="sv">9.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cloudflare/security-audit-skill"><i>cloudflare/</i>security-audit-skill</a><p>검증된 결과를 기계 판독 형식으로 내는 다단계 보안 감사용 코딩 에이전트 스킬</p><div class="rs"><span class="bar"><i style="--w:41"></i></span><span class="sv">8.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/hindsightai/hindsight"><i>hindsightai/</i>hindsight</a><p>학습하면서 나아지는 에이전트 메모리 시스템</p><div class="rs"><span class="bar"><i style="--w:34"></i></span><span class="sv">7.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mksglu/context-mode"><i>mksglu/</i>context-mode</a><p>코딩 에이전트의 도구 출력을 컨텍스트 창 밖에 두는 로컬 플러그인</p><div class="rs"><span class="bar"><i style="--w:18"></i></span><span class="sv">3.7만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/KKKKhazix/khazix-skills"><i>KKKKhazix/</i>khazix-skills</a><p>Claude Code, Codex 등 40여 에이전트용 중국어 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:11"></i></span><span class="sv">2.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/langbot-app/LangBot"><i>langbot-app/</i>LangBot</a><p>메신저 안에서 일하는 AI 에이전트 플랫폼</p><div class="rs"><span class="bar"><i style="--w:11"></i></span><span class="sv">2.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/MervinPraison/PraisonAI"><i>MervinPraison/</i>PraisonAI</a><p>완전 오프라인으로도 돌릴 수 있는 오픈소스 Python 에이전트 프레임워크</p><div class="rs"><span class="bar"><i style="--w:5"></i></span><span class="sv">1.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/MiniMax-AI/minimax-code"><i>MiniMax-AI/</i>minimax-code</a><p>비용과 주의력 한도 안에서 좋은 결과를 내는 데 맞춘 코딩 도구</p><div class="rs"><span class="bar"><i style="--w:2"></i></span><span class="sv">3.4k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/forcedotcom/sf-skills"><i>forcedotcom/</i>sf-skills</a><p>Salesforce 앱 개발용으로 큐레이션한 에이전트 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">1.6k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 12일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/news/risk-report-updates">8월 위험 보고서의 정렬·AI R&amp;D 위험 평가 갱신</a></h4><p>직전 호에서 다뤘다. 뉴스 목록 맨 위의 최신 항목이다.</p></div></li>
+      <li><time datetime="2026-12-12">12월 12일</time><div><h4>제목 없는 "Announcements" 항목</h4><p>뉴스 목록에 12월 12일자 발표 표시가 있으나 제목과 링크가 보이지 않아 내용은 확인하지 못했다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a><span class="tag">경제</span></h4><p>직전 호 헤드라인에서 다뤘다. 연구 목록에 이후 새 글은 없었다.</p></div></li>
+      <li><time datetime="2026-12-09">12월 9일</time><div><h4><a href="https://www.anthropic.com/research/multi-agent-governance">The political economy of multi-agent governance</a><span class="tag">정렬</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>Zyphra, 확산 방식 8B MoE 공개</h3><p>ZAYA1.5-8B-Diffusion은 88억 파라미터에 활성 13억, 컨텍스트 131,072 토큰인 모델이다. 하나의 순방향 계산으로 초안과 검증을 함께 하는 방식이며, vLLM은 자기회귀 대비 최대 2.2배 처리량을 보고했다. 가중치 공개 여부는 트래커와 달리 직접 확인하지 못했다.</p><p class="src"><a href="https://vllm.ai/blog/2026-12-10-zaya1.5-8b-diffusion">vLLM 블로그</a></p></div>
+      <div><h3>Grafana의 o11y-bench</h3><p>Grafana는 관측성 에이전트용 공개 벤치마크 o11y-bench를 운영하며 Fireworks의 Specialized Intelligence Index에 포함됐다고 밝혔다. 이번 모델 평가에도 Grafana의 자체 시험이 쓰였다.</p><p class="src"><a href="https://grafana.com/blog/evaluate-ai-models-for-observability-o11y-bench-joins-fireworks-specialized-intelligence-index-and-reaches-v1-1/">Grafana 블로그</a></p></div>
+      <div><h3>음성 인식 모델 잇따라</h3><p>12월 10일 Google의 Gemini Transcribe 1과 Live 1, Tether의 QVAC TranscribePsy2가 트래커에 올랐다. 성능과 조건은 확인하지 못했다.</p><p class="src"><a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a></p></div>
+      <div><h3>트렌딩의 새 얼굴</h3><p>Cloudflare의 보안 감사 스킬 security-audit-skill과 ponytail, PraisonAI가 오늘 트렌딩에 올랐다. 에이전트용 스킬·프레임워크가 계속 중심이다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 12일에 웹 검색으로 수집한 보도를 한국어로 정리한 제42호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
