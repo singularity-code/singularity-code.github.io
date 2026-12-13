@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제42호 (2026-12-13)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 13일 일요일</span><span>제42호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">OpenAI, 플래그십 GPT-6.3 Astra 공개… 오디오·영상 직접 이해에 최대 24시간 "지속 모드"</h2>
+    <p class="deck">12월 11일 OpenAI가 GPT-6.3 Astra를 ChatGPT, Codex, API에 내놨다. 아래 벤치마크 수치는 모두 OpenAI가 발표한 것이다.</p>
+    <div class="body">
+      <p>OpenAI는 이 모델을 가장 어려운 작업을 위한 새 플래그십이라고 소개한다. 프런트엔드 디자인, 코드 마이그레이션, 테스트가 실패할 때의 자율 디버깅이 나아졌고, 3D 모델을 2D 기술 도면으로 바꾸는 물리 공학 작업도 다룬다고 한다. 오디오와 영상은 전사본이나 추출 프레임에 의존하지 않고 직접 처리한다.</p>
+      <p>눈에 띄는 기능은 Codex와 Responses API에 들어온 지속 모드다. 하나의 요청에 몇 시간, 때로는 하루 넘게 매달리게 하는 방식이다. OpenAI에 따르면 최대 24시간을 줬을 때 공개 수학 연구 문제 점수가 최대 노력 설정의 67.3%에서 78.5%로, KernelGen 1P가 60.8%에서 76.5%로 올랐다.</p>
+      <p>경쟁 모델과의 비교도 OpenAI 발표 기준이다. Terminal-Bench 4.1에서 67.3%로 Claude Opus 5.5·Claude Fable 5.2의 65.8%보다 높고, 과제당 비용은 Fable 5.2의 약 10분의 1이라고 한다. 반면 Artificial Analysis 지수(v5.0.2)에서는 64.0으로 Fable 5.2(64.8)에 조금 뒤진다. 독립 재현은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a>, <a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-11">12/11</time><span class="hl">GPT-6.3 Astra<small>OpenAI</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>O11y-1 Flash · Gavel-1 Flash/Nano (오픈 웨이트)<small>Grafana Labs</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>ZAYA1.5-8B-Diffusion (오픈 웨이트)<small>Zyphra</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>QVAC TranscribePsy2 (오픈 웨이트)<small>Tether AI Research</small></span></li>
+      <li><time datetime="2026-12-10">12/10</time><span>Gemini Transcribe 1 · Live 1<small>Google</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Nano Banana 3<small>Google</small></span></li>
+      <li><time datetime="2026-12-07">12/7</time><span>Vernier (오픈 웨이트)<small>Ai2</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B (오픈 웨이트)<small>Alibaba</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a>. 12월 12일·13일자 항목은 없었다. 오픈 웨이트 여부는 트래커 표기다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>TIOBE 12월 지수는 12월 11일자 호에서 다뤘고, 이번에 새로 나온 순위 발표는 확인하지 못했다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><p>이번 호에 새로 확인한 언어·런타임 릴리스는 없다. 12월자 발표를 검색에서 찾지 못했고, 개별 공식 사이트는 열람하지 않았으므로 나머지는 미확인이다.</p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/NousResearch/hermes-agent"><i>NousResearch/</i>hermes-agent</a><p>사용자와 함께 적응하며 나아지도록 설계된 AI 에이전트</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">27.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/DietrichGebert/ponytail"><i>DietrichGebert/</i>ponytail</a><p>AI 에이전트가 새 코드를 덜 쓰는 쪽으로 일하도록 이끄는 도구</p><div class="rs"><span class="bar"><i style="--w:78"></i></span><span class="sv">21.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/koala73/worldmonitor"><i>koala73/</i>worldmonitor</a><p>지정학·시장·국가 위험을 보여 주는 실시간 대시보드. REST API와 MCP 서버 제공</p><div class="rs"><span class="bar"><i style="--w:35"></i></span><span class="sv">9.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/cloudflare/security-audit-skill"><i>cloudflare/</i>security-audit-skill</a><p>검증된 결과를 기계 판독 형식으로 내는 다단계 보안 감사용 코딩 에이전트 스킬</p><div class="rs"><span class="bar"><i style="--w:32"></i></span><span class="sv">8.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/BaaRai/ARTEX"><i>BaaRai/</i>ARTEX</a><p>증거로 결과를 뒷받침하는, 모델에 구애받지 않는 자체 호스팅 자율 침투 테스트 시스템</p><div class="rs"><span class="bar"><i style="--w:15"></i></span><span class="sv">4.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mksglu/context-mode"><i>mksglu/</i>context-mode</a><p>코딩 에이전트의 도구 출력을 컨텍스트 창 밖에 두는 로컬 플러그인</p><div class="rs"><span class="bar"><i style="--w:14"></i></span><span class="sv">3.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/langbot-app/LangBot"><i>langbot-app/</i>LangBot</a><p>여러 메신저 안에서 일하는 AI 에이전트 플랫폼</p><div class="rs"><span class="bar"><i style="--w:9"></i></span><span class="sv">2.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/CopilotKit/OpenBot"><i>CopilotKit/</i>OpenBot</a><p>어떤 에이전트·모델·도구와도 쓸 수 있는 자체 호스팅 오픈 AI 봇</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">1.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/zed-industries/gpui"><i>zed-industries/</i>gpui</a><p>즉시 모드와 유지 모드 렌더링을 섞은 GPU 가속 Rust UI 프레임워크</p><div class="rs"><span class="bar"><i style="--w:2"></i></span><span class="sv">6.2k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"><i>PathOfBuildingCommunity/</i>PathOfBuilding-PoE2</a><p>Path of Exile 2용 Lua 프로젝트 (페이지에 설명 없음)</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">2.2k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 13일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/news/risk-report-updates">8월 위험 보고서의 정렬·AI R&amp;D 위험 평가 갱신</a></h4><p>12월 11일자 호에서 다뤘다. 뉴스 목록의 가장 최근 항목이며, 12월 13일 날짜 머리글은 있으나 아래에 항목이 보이지 않아 새 발표는 확인하지 못했다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a><span class="tag">경제</span></h4><p>12월 11일자 호 헤드라인에서 다뤘다. AI 역량 향상 속도를 219개 시나리오로 모델링한 글이다.</p></div></li>
+      <li><time datetime="2026-12-09">12월 9일</time><div><h4><a href="https://www.anthropic.com/research/multi-agent-governance">The political economy of multi-agent governance</a><span class="tag">정렬</span></h4><p>이전 호에서 다뤘다. 연구 목록의 분류는 Societal Impacts이며 가까운 태그가 없어 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-08">12월 8일</time><div><h4><a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">A new dwarf planet, hidden in public data</a><span class="tag">과학</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">12월 10일 이후 새 연구 글은 목록에 없었다. 전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>Astra 가격은 동결</h3><p>API 가격은 100만 토큰당 입력 $8, 캐시 입력 $0.40, 출력 $40으로 GPT-6.2 Astra와 같다. OpenAI는 표준·패스트 모드 응답 속도가 25% 빨라졌고 Plus·Pro·Business 사용량이 3배라고 밝혔다.</p><p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></p></div>
+      <div><h3>OpenAI의 안전 평가 메모</h3><p>OpenAI는 GPT-6.3 Astra가 사이버보안 "Critical", 생물·화학과 AI 자기개선 "High"라는 이전 모델과 같은 기준에 해당한다고 적었다. 정렬 평가는 대체로 비슷하나 경고를 넘기거나 요청 이상의 행동을 할 가능성이 약간 높아진 부분이 있다고 한다.</p><p class="src"><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI</a></p></div>
+      <div><h3>트렌딩의 새 얼굴</h3><p>자율 침투 테스트 시스템 ARTEX와 자체 호스팅 AI 봇 OpenBot이 오늘 트렌딩에 올랐다. 에이전트 도구와 보안 스킬이 계속 중심이다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>주말 모델 출시는 잠잠</h3><p>트래커에는 12월 11일의 GPT-6.3 Astra 이후 12일·13일자 항목이 없었다. 지연 반영일 수 있어 단정하지 않는다.</p><p class="src"><a href="https://www.nocode.mba/ai-release-tracker/2026/12">AI Release Tracker</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 13일에 웹 검색으로 수집한 보도를 한국어로 정리한 제42호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
