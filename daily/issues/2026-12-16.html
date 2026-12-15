@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제44호 (2026-12-16)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 16일 수요일</span><span>제44호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">DeepSeek, 오픈 웨이트 DeepSeek-V4.1-Flash-1214 공개: 트래커 기준 12월 14일 등재</h2>
+    <p class="deck">AI Release Tracker가 12월 14일자로 DeepSeek-V4.1-Flash-1214를 오픈 웨이트 모델로 올렸다. 이 체크포인트 자체의 사양과 성능은 확인하지 못했다.</p>
+    <div class="body">
+      <p>트래커 목록에는 DeepSeek-V4.1-Flash-1214가 12월 14일 신규 항목으로, 오픈 웨이트(OW) 표기와 함께 올라 있다. 12월 12일 이후 트래커에 새로 추가된 모델은 이것 하나뿐이었고, 15일자 항목은 없었다. 파라미터 수, 라이선스, 컨텍스트 길이, 벤치마크는 트래커 페이지에 적혀 있지 않았다.</p>
+      <p>이름의 '-1214'가 실제로 어떤 체크포인트를 가리키는지는 검색으로 확인되지 않았다. 참고로 기본 모델인 DeepSeek-V4.1-Flash에 대해서는 NVIDIA 문서가 5520억 파라미터 MoE, 100만 토큰 컨텍스트, 텍스트·이미지 입력, MIT 라이선스로 소개하고 GPQA Diamond 90.9 등의 수치를 전한다. 이는 DeepSeek가 내놓은 수치이며 NVIDIA는 독립 검증하지 않았다고 밝혔다. 이 수치를 12월 14일 체크포인트에 그대로 적용할 수는 없다.</p>
+      <p>정리하면 새 오픈 웨이트가 나왔다는 사실은 트래커 기준이고, 무엇이 바뀌었는지는 미확인이다. DeepSeek 공식 모델 페이지나 Hugging Face 변경 이력을 확인해야 한다.</p>
+      <p class="src">출처 <a href="https://aireleasetracker.com/latest">AI Release Tracker</a>, <a href="https://build.nvidia.com/deepseek-ai/deepseek-v4.1-flash/modelcard">NVIDIA 모델 카드(기본 모델)</a>, <a href="https://api-docs.deepseek.com/news/news260910">DeepSeek API 문서(기본 모델)</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-14">12/14</time><span class="hl">DeepSeek-V4.1-Flash-1214 (오픈 웨이트)<small>DeepSeek</small></span></li>
+      <li><time datetime="2026-12-12">12/12</time><span>Bienenelfe-Mini (오픈 웨이트)<small>Aleph Alpha</small></span></li>
+      <li><time datetime="2026-12-11">12/11</time><span>GPT-6.3 Astra<small>OpenAI</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Muse Ember 1.1<small>Meta</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B (오픈 웨이트)<small>Qwen</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MiniMax M4<small>MiniMax</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://aireleasetracker.com/latest">AI Release Tracker</a>. 12월 15일자 항목은 없었다. 12/12 항목은 앞선 호의 트래커 확인에 따랐다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>이번 조사에서 새로 나온 TIOBE 등 순위 발표는 확인하지 못했다. 12월 지수는 앞선 호에서 다뤘다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><p>이번 호에 새로 확인한 언어·런타임·프레임워크 릴리스는 없다. 공식 릴리스 페이지를 열람하지 않았으므로 나머지는 미확인이다.</p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/mattpocock/skills"><i>mattpocock/</i>skills</a><p>저자 본인의 에이전트 설정에서 추린 엔지니어용 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">34.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/obra/superpowers"><i>obra/</i>superpowers</a><p>소프트웨어 에이전트를 위한 스킬 프레임워크이자 개발 방법론</p><div class="rs"><span class="bar"><i style="--w:97"></i></span><span class="sv">33.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/NousResearch/hermes-agent"><i>NousResearch/</i>hermes-agent</a><p>시간이 갈수록 나아지도록 설계된 범용 에이전트</p><div class="rs"><span class="bar"><i style="--w:78"></i></span><span class="sv">27.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/heygen-com/hyperframes"><i>heygen-com/</i>hyperframes</a><p>HTML로 쓰고 MP4로 렌더링하는 오픈소스 AI 영상 편집기</p><div class="rs"><span class="bar"><i style="--w:30"></i></span><span class="sv">10.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/shiyu-coder/Kronos"><i>shiyu-coder/</i>Kronos</a><p>금융 시장 데이터를 위한 파운데이션 모델</p><div class="rs"><span class="bar"><i style="--w:14"></i></span><span class="sv">4.9만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/mksglu/context-mode"><i>mksglu/</i>context-mode</a><p>코딩 에이전트의 도구 출력을 컨텍스트 창 밖에 두는 로컬 플러그인</p><div class="rs"><span class="bar"><i style="--w:12"></i></span><span class="sv">4.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/BitterSecurity/Decepticon"><i>BitterSecurity/</i>Decepticon</a><p>레드팀 작업용 자율 해킹 에이전트</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">1.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/horizon-rust/horizon"><i>horizon-rust/</i>horizon</a><p>Minecraft 26.3을 Rust로 다시 쓴 프로젝트</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">1.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/danieldaeschle/rusty-teams"><i>danieldaeschle/</i>rusty-teams</a><p>빠른 네이티브 Microsoft Teams 채팅 클라이언트</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">1.5k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 성인용 앱 클라이언트 1건은 제외했다. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 16일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">Economic Index 데이터, 매월 공개로 전환</a></h4><p>Anthropic은 Economic Index 데이터를 매월, 해당 월이 끝나고 약 45일 뒤에 공개하겠다고 밝혔다. 이번에는 Chat·Cowork, 1st-party API, Claude Code 사용 데이터를 2026년 10월분까지 Hugging Face와 Economic Index 사이트에 올렸다. 제품 출시가 아니라 데이터 공개 소식이다.</p></div></li>
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4>8월 위험 보고서의 정렬·AI R&amp;D 위험 평가 갱신</h4><p>뉴스 목록의 가장 최근 항목으로, 앞선 호에서 다뤘다. 이후 뉴스 목록에 새 발표는 없었다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/research/economic-index-december-2026-report">Anthropic Economic Index report: Undercurrents</a><span class="tag">경제</span></h4><p>AI 노출도가 가장 높은 산업 4분의 1은 2025년 이후 연간 노동생산성 성장률이 다른 산업보다 6%p 높았다고 한다. 보고서는 AI 외 요인도 작용했다고 보며, AI의 기여를 연 0.3~1%p로 신중하게 추정한다. 노출도가 높은 직업과 낮은 직업 사이의 실업률·임금 격차는 팬데믹 이후 큰 변화가 없었고, 4년제 컴퓨팅 전공 등록은 2024년 이후 약 20% 줄었다. 이상은 Anthropic의 분석이다.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/institute/scaling-agents">Evidence from scaling agents at Anthropic</a><span class="tag">엔지니어링</span></h4><p>Anthropic Institute가 낸 글로, 내부 에이전트 플랫폼에서 10월 기준 동시 가동 에이전트가 약 4만 3000개로 직원 약 5300명을 크게 웃돈다고 밝힌다. 10개 이상 팀으로 일하는 에이전트 비중은 3월 1%에서 10월 72%로 늘었다. 한편 한 팀이 하루에 권한 요청을 6만 1435번 보내는 등 큰 팀은 노력이 낭비되기도 했고, 10월 출력 토큰의 약 3분의 1이 에이전트 간 검수에 쓰였다. 모두 Anthropic 내부 수치다. 목록에 분류 표시가 없어 태그는 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">Anthropic Economic Index data release: December 2026</a><span class="tag">경제</span></h4><p>위 제품 소식에서 설명한 월간 데이터 공개의 첫 회분이다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 뉴스는 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>에이전트 스킬 저장소가 트렌딩 최상단</h3><p>mattpocock/skills와 obra/superpowers가 각각 30만 개 넘는 스타로 목록 최상단에 올랐다. 둘 다 코딩 에이전트에게 스킬을 쥐여 주는 방식이다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>HTML로 영상 만들기</h3><p>heygen-com/hyperframes는 HTML을 쓰면 MP4로 렌더링해 주는 오픈소스 AI 영상 편집기로 소개된다. 스타는 10만 6천여 개다.</p><p class="src"><a href="https://github.com/heygen-com/hyperframes">GitHub</a></p></div>
+      <div><h3>컴퓨팅 전공 등록 감소</h3><p>Anthropic 보고서에 따르면 미국 4년제 대학의 컴퓨팅 전공 등록자는 2024년 이후 거의 20% 줄었다. AI 노출도가 높은 전공일수록 증가세가 약했다고 한다.</p><p class="src"><a href="https://www.anthropic.com/research/economic-index-december-2026-report">Anthropic</a></p></div>
+      <div><h3>12월 15일 모델 출시는 없음</h3><p>트래커에는 14일 DeepSeek-V4.1-Flash-1214 이후 15일자 항목이 없었다. 반영이 늦을 수 있어 단정하지 않는다.</p><p class="src"><a href="https://aireleasetracker.com/latest">AI Release Tracker</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 16일에 웹 검색으로 수집한 보도를 한국어로 정리한 제44호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
