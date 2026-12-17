@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제46호 (2026-12-18)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 18일 금요일</span><span>제46호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Anthropic, Claude 에이전트가 공개 생물 데이터에서 찾은 '추측' 수백 건 공개하고 최대 1억 달러 연구비 지원</h2>
+    <p class="deck">Claude Conjectures는 Claude 에이전트 팀이 공개된 유전체·단백질 구조 데이터에서 아직 실험으로 확인되지 않은 유망한 주장을 골라낸 프로젝트다. 모든 내용은 Anthropic의 자체 발표다.</p>
+    <div class="body">
+      <p>Anthropic에 따르면 에이전트들은 "새롭거나 특이하거나 전례 없는" 것을 찾으라는 폭넓은 지시를 받고 약 두 달간 수만 건의 후보를 만들었다. 에이전트끼리 서로의 단서를 비판하고, 기존 문헌과 겹치는지 확인하고, 분석을 재현하고, 중요도를 매겼다. 이후 Anthropic 과학자들이 가장 유력한 단서를 검토해 '추측(conjecture)'으로 다듬었으며, 수백 건의 정리된 목록이 공개됐다.</p>
+      <p>주제는 대체 유전 암호, 뇌에서 작동하지만 간과돼 온 유전자, 자연 유래 유전자 편집기 후보, 바이러스 감염 후 자가면역 질환과 연관된 RNA 스플라이싱 과정, 상어의 새로운 후각 수용체 계열 후보 등 생물계 전반에 걸친다. 방법으로는 전문 소프트웨어 없이 Claude가 최대 6만 4천 개의 DNA 문자를 직접 읽는 '게놈 응시'와, 오픈소스 단백질 형태 비교 도구 VIA-align이 소개됐다. Anthropic 자체 연구실은 네 건에 대해 예비적 실험 근거를 얻었다고 함께 공개한 기술 논문에서 밝혔다. 그 외 추측은 실험 검증 전이며, 독립 검증은 확인하지 못했다.</p>
+      <p>Anthropic은 추측을 추적할 연구자에게 최대 1억 달러 규모의 보조금을 내걸었다. 선정된 프로젝트마다 현금 12만 달러(간접비 최대 2만 달러 포함)와 Claude 크레딧 10만 달러를 주며, 추측 하나당 한 건만 지원한다. 학계·비영리 소속에 기관 승인, Claude Enterprise 또는 Team 이용권이 필요하다. 신청은 마감 없이 열려 있고 심사는 1월 초 시작된다. 수혜자는 음성 결과를 포함한 결과를 6개월 안에 공개해야 한다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/conjectures">Anthropic</a>, <a href="https://www.anthropic.com/research">Anthropic Research 목록</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-14">12/14</time><span class="hl">DeepSeek-V4.1-Flash-1214<small>DeepSeek</small></span></li>
+      <li><time datetime="2026-12-11">12/11</time><span>GPT-6.3 Astra<small>OpenAI</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Muse Ember 1.1<small>Meta</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B<small>Qwen</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MedGemma 2 26B-A4B IT · E4B IT<small>Google</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MiniMax M4<small>MiniMax</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>Solar Mini 4.5<small>Upstage</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://llm-stats.com/llm-updates">LLM Stats</a>. 12/14 이후 새 항목은 없었다. 오픈 웨이트 여부는 이 페이지에 표시되지 않아 생략했다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>이번 조사에서 새로 나온 TIOBE 등 순위 발표는 확인하지 못했다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><p>이번 호에 새로 확인한 언어·런타임·프레임워크 릴리스는 없다. 공식 릴리스 페이지는 열람하지 않아 나머지는 미확인이다.</p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/mattpocock/skills"><i>mattpocock/</i>skills</a><p>저자 본인의 설정에서 추린 숙련 엔지니어용 에이전트 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">35.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/obra/superpowers"><i>obra/</i>superpowers</a><p>소프트웨어 에이전트를 위한 스킬 프레임워크이자 개발 방법론</p><div class="rs"><span class="bar"><i style="--w:97"></i></span><span class="sv">34.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/shanraisshan/claude-code-best-practice"><i>shanraisshan/</i>claude-code-best-practice</a><p>즉흥 코딩에서 규율 있는 에이전트 엔지니어링으로 넘어가는 Claude 활용 가이드</p><div class="rs"><span class="bar"><i style="--w:21"></i></span><span class="sv">7.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/commaai/openpilot"><i>commaai/</i>openpilot</a><p>300여 차종의 운전자 보조를 끌어올리는 오픈소스 로보틱스 운영체제</p><div class="rs"><span class="bar"><i style="--w:19"></i></span><span class="sv">6.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/gofiber/fiber"><i>gofiber/</i>fiber</a><p>Express에서 영감을 받은 Go 웹 프레임워크</p><div class="rs"><span class="bar"><i style="--w:12"></i></span><span class="sv">4.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/aquasecurity/trivy"><i>aquasecurity/</i>trivy</a><p>컨테이너·쿠버네티스·코드·클라우드의 취약점, 설정 오류, 비밀 정보, SBOM 스캐너</p><div class="rs"><span class="bar"><i style="--w:12"></i></span><span class="sv">4.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/BitterSecurity/Decepticon"><i>BitterSecurity/</i>Decepticon</a><p>레드팀 작업용 자율 해킹 에이전트</p><div class="rs"><span class="bar"><i style="--w:5"></i></span><span class="sv">1.9만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/openai/plugins"><i>openai/</i>plugins</a><p>OpenAI의 플러그인 저장소</p><div class="rs"><span class="bar"><i style="--w:3"></i></span><span class="sv">1.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/google-gemini/gemini-skills"><i>google-gemini/</i>gemini-skills</a><p>Gemini API·SDK와 모델·에이전트 연동을 위한 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:2"></i></span><span class="sv">5.9k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/danieldaeschle/rusty-teams"><i>danieldaeschle/</i>rusty-teams</a><p>Rust로 만든 가볍고 빠른 네이티브 Microsoft Teams 채팅 클라이언트</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">3.0k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 18일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-17">12월 17일</time><div><h4>Claude Conjectures</h4><p>톱 기사에서 다뤘다. 제품 출시라기보다 연구 프로젝트와 보조금 프로그램 소식이다.</p></div></li>
+      <li><time datetime="2026-12-16">12월 16일</time><div><h4>Arm과 Model Hardware Standard 확장</h4><p>전 호에서 다뤘다. 뉴스 목록 기준 이후 새 발표는 이 건과 위 건뿐이다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-17">12월 17일</time><div><h4><a href="https://www.anthropic.com/conjectures">Introducing Claude Conjectures</a><span class="tag">과학</span></h4><p>Claude 에이전트가 공개 유전체·단백질 데이터에서 추려낸 추측 목록과 연구비 프로그램. 자세한 내용은 톱 기사 참조.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/research/economic-index-december-2026-report">Anthropic Economic Index report: Undercurrents</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 뉴스는 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>Gemini 스킬 저장소 트렌딩 진입</h3><p>google-gemini/gemini-skills가 트렌딩에 올랐다. Gemini API와 SDK를 다루는 에이전트용 스킬 모음으로 소개되며 스타는 5.9k다. 상세 내용은 열람하지 않았다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>보안 스캐너 trivy도 목록에</h3><p>aquasecurity/trivy가 트렌딩에 올랐다. 컨테이너, 쿠버네티스, 코드, 클라우드의 취약점과 설정 오류, 비밀 정보, SBOM을 검사하는 도구로 스타는 4.1만이다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>Conjectures 보조금 조건</h3><p>신청은 마감 없이 받고 심사는 1월 초 시작한다. 결과는 음성 결과까지 6개월 안에 공개해야 한다고 한다.</p><p class="src"><a href="https://www.anthropic.com/conjectures">Anthropic</a></p></div>
+      <div><h3>모델 출시는 잠잠</h3><p>집계 사이트에는 12월 14일 DeepSeek-V4.1-Flash-1214 이후 새 항목이 보이지 않았다. 반영이 늦을 수 있어 단정하지 않는다.</p><p class="src"><a href="https://llm-stats.com/llm-updates">LLM Stats</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 18일에 웹 검색으로 수집한 보도를 한국어로 정리한 제46호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
