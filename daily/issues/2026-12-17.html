@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제45호 (2026-12-17)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 17일 목요일</span><span>제45호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Anthropic, Arm 등과 Model Hardware Standard 확장: AI 에이전트가 센서·로봇을 다루는 연구 프리뷰 규격</h2>
+    <p class="deck">12월 16일 Anthropic이 Arm, HHMI Janelia와 함께 MHS를 센서에서 로봇까지 넓혔다고 밝혔다. 오픈소스 공개도 준비 중이라고 한다.</p>
+    <div class="body">
+      <p>Anthropic 발표에 따르면 Model Hardware Standard(MHS)는 AI 에이전트가 물리 장치를 안전하게 다루도록 하는 연구 프리뷰 규격이다. 지난 1년간 Arm, HHMI Janelia Research Campus와 협력해 적용 범위를 다양한 장비로 넓혔다.</p>
+      <p>Arm은 MHS를 단일 장치에서 네트워크로 묶인 장치 무리(fleet)로, 그리고 저전력 칩으로 확장하는 데 기여했다고 한다. Infineon, NXP, Universal Robots, AWS, Oracle 등이 통합을 진행하거나 검토 중이다. 규격의 세부 사양은 본문에서 확인하지 못했다.</p>
+      <p>이번 호는 새 모델 공개가 트래커·집계 사이트에서 확인되지 않아, 모델 대신 이 발표를 톱으로 골랐다. 모든 내용은 Anthropic의 자체 발표이며 독립 검증은 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://www.anthropic.com/news/model-hardware-standard-arm">Anthropic</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-14">12/14</time><span class="hl">DeepSeek-V4.1-Flash-1214<small>DeepSeek</small></span></li>
+      <li><time datetime="2026-12-11">12/11</time><span>GPT-6.3 Astra<small>OpenAI</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Muse Ember 1.1<small>Meta</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B<small>Qwen</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MedGemma 2 26B-A4B IT · E4B IT<small>Google</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MiniMax M4<small>MiniMax</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>Solar Mini 4.5<small>Upstage</small></span></li>
+      <li><time datetime="2026-12-02">12/2</time><span>GLM-5.4<small>Zhipu AI</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://llm-stats.com/ai-news">LLM Stats</a>. 12/14 이후 새 항목은 없었다. 오픈 웨이트 여부는 이 페이지에 표시되지 않아 생략했다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>이번 조사에서 새로 나온 TIOBE 등 순위 발표는 확인하지 못했다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><p>이번 호에 새로 확인한 언어·런타임·프레임워크 릴리스는 없다. 공식 릴리스 페이지는 열람하지 않아 나머지는 미확인이다.</p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/mattpocock/skills"><i>mattpocock/</i>skills</a><p>저자 본인의 .agents 폴더에서 추린 엔지니어용 에이전트 스킬 모음</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">35.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/heygen-com/hyperframes"><i>heygen-com/</i>hyperframes</a><p>HTML로 쓰고 MP4로 렌더링하는 오픈소스 AI 영상 편집기</p><div class="rs"><span class="bar"><i style="--w:31"></i></span><span class="sv">10.9만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/shanraisshan/claude-code-best-practice"><i>shanraisshan/</i>claude-code-best-practice</a><p>즉흥 코딩에서 구조적인 에이전트 엔지니어링으로 넘어가는 Claude 활용법</p><div class="rs"><span class="bar"><i style="--w:20"></i></span><span class="sv">7.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/BitterSecurity/Decepticon"><i>BitterSecurity/</i>Decepticon</a><p>레드팀 작업용 자율 해킹 에이전트</p><div class="rs"><span class="bar"><i style="--w:5"></i></span><span class="sv">1.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/horizon-rust/horizon"><i>horizon-rust/</i>horizon</a><p>Minecraft 26.3을 Rust로 다시 쓴 프로젝트</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">1.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/jamwithai/production-agentic-rag-course"><i>jamwithai/</i>production-agentic-rag-course</a><p>프로덕션급 agentic RAG를 만드는 파이썬 강의</p><div class="rs"><span class="bar"><i style="--w:3"></i></span><span class="sv">1.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/openai/plugins"><i>openai/</i>plugins</a><p>OpenAI의 플러그인 모음(JavaScript)</p><div class="rs"><span class="bar"><i style="--w:3"></i></span><span class="sv">1.0만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/vllm-project/vllm-ascend"><i>vllm-project/</i>vllm-ascend</a><p>Huawei Ascend 칩에서 vLLM을 돌리는 커뮤니티 하드웨어 플러그인</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">3.4k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/danieldaeschle/rusty-teams"><i>danieldaeschle/</i>rusty-teams</a><p>Rust로 만든 가볍고 빠른 네이티브 Microsoft Teams 채팅 클라이언트</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">2.6k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/Zaneris/passenger"><i>Zaneris/</i>passenger</a><p>Avalonia 기반 오픈소스 C#/.NET IDE. 디버거, 프로파일러, MCP 서버 포함</p><div class="rs"><span class="bar"><i style="--w:1"></i></span><span class="sv">1.9k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 17일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-16">12월 16일</time><div><h4><a href="https://www.anthropic.com/news/model-hardware-standard-arm">Arm과 Model Hardware Standard 확장</a></h4><p>톱 기사에서 다룬 내용이다. 제품 출시가 아니라 연구 프리뷰 규격의 확장 소식이다.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">러시아 전쟁 인력 모집 작전에 Claude 악용 차단</a></h4><p>Anthropic은 9월 자동 탐지로 계정 하나를 잡아 최소 12개 계정의 모집 네트워크를 찾아냈다고 밝혔다. 모스크바 소프트웨어 회사 직원들이 가짜 일자리 제안으로 짐바브웨·에콰도르 등의 취약 계층을 러시아군에 모집했고, Claude를 소프트웨어 제작·대본 작성·이동 경로·급여 처리에 썼다고 한다. 서류 위조 같은 일부 요청은 Claude가 거부했다. Anthropic·OpenAI·Meta가 차단 또는 교란했다.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">프런티어 AI 기업에 독립 평가자를 상주시키는 정책 원칙</a></h4><p>Anthropic은 독립 검증 기관(IVO)이 통제력 상실, 자동화된 AI 연구, 생물무기, 사이버 작전, 모델 가중치 보안 같은 치명적 위험을 평가해야 한다고 주장한다. 내부 시스템 접근권과 독립성, 정부의 시정 명령·벌금 등 조치 수단도 제안한다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/institute/scaling-agents">Evidence from scaling agents at Anthropic</a><span class="tag">엔지니어링</span></h4><p>이전 호에서 다뤘다. 목록에는 Agents로 표시돼 있고, 템플릿 분류가 없어 태그는 임의로 붙였다.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/research/economic-index-december-2026-report">Anthropic Economic Index report: Undercurrents</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다.</p></div></li>
+    </ul>
+    <p class="src">12월 15일 이후 새 연구 글은 목록에 없었다. 전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 뉴스는 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>트렌딩 1위는 OpenAI 플러그인</h3><p>openai/plugins가 GitHub 트렌딩 맨 위에 올랐다. 스타는 1만 개 남짓이다. 상세 내용은 열람하지 않았다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>Claude Code 활용 가이드가 7만 스타</h3><p>shanraisshan/claude-code-best-practice는 즉흥 코딩에서 구조적 에이전트 엔지니어링으로 넘어가는 방법을 다룬다고 소개된다. 스타는 7만 1천여 개다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>Anthropic, 암호학 공동 성명 두 건</h3><p>12월 2일 포스트양자 암호 전환에 관한 공동 성명, 12월 5일 Anthropic·OpenAI의 암호학 진전 공동 성명이 뉴스 목록에 있다. 본문은 열람하지 않았다.</p><p class="src"><a href="https://www.anthropic.com/news">Anthropic News</a></p></div>
+      <div><h3>모델 출시는 잠잠</h3><p>집계 사이트에는 12월 14일 DeepSeek-V4.1-Flash-1214 이후 새 항목이 보이지 않았다. 반영이 늦을 수 있어 단정하지 않는다.</p><p class="src"><a href="https://llm-stats.com/ai-news">LLM Stats</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 17일에 웹 검색으로 수집한 보도를 한국어로 정리한 제45호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
