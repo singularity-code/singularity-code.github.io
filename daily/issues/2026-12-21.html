@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제49호 (2026-12-21)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2026년 12월 21일 월요일</span><span>제49호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">Google Research, 에이전트 '하네스'를 스스로 다듬는 Harness² 공개: GitHub 트렌딩 3만 스타</h2>
+    <p class="deck">모델 가중치는 그대로 두고 프롬프트·도구·메모리 등 에이전트 주변 시스템을 과제별로 최적화하는 프레임워크다. 이번 호는 새 모델 출시가 없어 트렌딩 저장소를 톱으로 골랐다.</p>
+    <div class="body">
+      <p>저장소 README에 따르면 Harness²는 "재귀적 에이전트 하네싱"을 위한 프레임워크로 Apache 2.0 라이선스다. 하네스는 모델을 둘러싼 프롬프트, 도구, 메모리, 스킬, 오케스트레이션 전체를 뜻하며, 이 프레임워크는 가중치를 건드리지 않고 이 계층만 최적화한다.</p>
+      <p>과제마다 제안(propose)·탐색(probe)·구성(compose)을 반복해 실행 하네스를 다듬고, 각 과제에서 얻은 교훈을 이후 과제에 넘긴다고 한다. OpenCode와 Codex 실행기를 지원하고 JobBench, LAB, WorkBuddy-Bench 세 벤치마크가 들어 있다. 스타는 약 3.08만, 포크는 약 3.1k로 확인했다.</p>
+      <p>저장소는 공식 지원되는 Google 제품이 아니라고 밝힌다. 성능 수치와 벤치마크 결과는 이번 조사에서 열람하지 않았고 독립 검증도 확인하지 못했다.</p>
+      <p class="src">출처 <a href="https://github.com/google-research/harness2">GitHub google-research/harness2</a>, <a href="https://github.com/trending">GitHub Trending</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-14">12/14</time><span class="hl">DeepSeek-V4.1-Flash-1214<small>DeepSeek · 오픈소스로 표기</small></span></li>
+      <li><time datetime="2026-12-11">12/11</time><span>GPT-6.3 Astra<small>OpenAI</small></span></li>
+      <li><time datetime="2026-12-08">12/8</time><span>Muse Ember 1.1<small>Meta</small></span></li>
+      <li><time datetime="2026-12-04">12/4</time><span>Qwen4-35B-A3B<small>Alibaba Cloud / Qwen · 오픈소스로 표기</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MedGemma 2 26B-A4B IT · E4B IT<small>Google</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>MiniMax M4<small>MiniMax</small></span></li>
+      <li><time datetime="2026-12-03">12/3</time><span>Solar Mini 4.5<small>Upstage</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://llm-stats.com/llm-updates">LLM Stats</a>. 12/14 이후 새 항목은 없었다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>이번 조사에서 새로 나온 TIOBE 등 순위 발표는 확인하지 못했다.</p><p class="src">출처 <a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a></p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>Python 3.15.3 (12월 8일) <code>3.15.3</code></li><li>Python 3.14.11 (12월 8일) <code>3.14.11</code></li></ul><p>python.org 다운로드 목록에서 날짜를 확인했고 변경 내용은 열람하지 않았다. Node.js·Rust·Go·TypeScript의 새 릴리스는 확인하지 못했다.</p><p class="src"><a href="https://www.python.org/downloads/">python.org</a></p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/sickn33/agentic-awesome-skills"><i>sickn33/</i>agentic-awesome-skills</a><p>코딩 에이전트용 재사용 스킬 3,800개 이상을 모은 라이브러리(CLI·MCP·플러그인 지원)</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">5.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/google-research/harness2"><i>google-research/</i>harness2</a><p>모델 가중치는 두고 에이전트 하네스를 과제별로 최적화하는 Google Research 프레임워크</p><div class="rs"><span class="bar"><i style="--w:58.5"></i></span><span class="sv">3.1만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/antirez/ds4"><i>antirez/</i>ds4</a><p>Metal·CUDA·ROCm에서 DeepSeek 4 Flash와 Pro를 돌리는 로컬 추론 엔진</p><div class="rs"><span class="bar"><i style="--w:47.5"></i></span><span class="sv">2.5만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/ag-ui-protocol/ag-ui"><i>ag-ui-protocol/</i>ag-ui</a><p>에이전트를 프런트엔드 앱에 붙이는 Agent-User Interaction Protocol</p><div class="rs"><span class="bar"><i style="--w:44.2"></i></span><span class="sv">2.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/1jehuang/jcode"><i>1jehuang/</i>jcode</a><p>멀티 에이전트 개발 워크플로를 겨냥해 Rust로 만든 고성능 코딩 에이전트 하네스</p><div class="rs"><span class="bar"><i style="--w:43.7"></i></span><span class="sv">2.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/SnailSploit/Claude-Red"><i>SnailSploit/</i>Claude-Red</a><p>공격 표면별 SKILL.md로 정리한 Claude용 공격 보안 스킬 라이브러리</p><div class="rs"><span class="bar"><i style="--w:24.5"></i></span><span class="sv">1.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/fastrepl/anarlog"><i>fastrepl/</i>anarlog</a><p>로컬 우선 오픈소스 AI 회의 노트 앱(자체 키 사용)</p><div class="rs"><span class="bar"><i style="--w:22.2"></i></span><span class="sv">1.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/Leonxlnx/cinetic"><i>Leonxlnx/</i>cinetic</a><p>코딩 에이전트가 코드로 시네마틱 런칭 영상과 모션 디자인을 만든다</p><div class="rs"><span class="bar"><i style="--w:12.7"></i></span><span class="sv">6.7k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/google/GNM"><i>google/</i>GNM</a><p>파라메트릭 인체 모델과 인식 도구의 오픈 생태계, 첫 구성은 GNM Head</p><div class="rs"><span class="bar"><i style="--w:7.7"></i></span><span class="sv">4.1k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/HiveForensics-AI/knolo-core"><i>HiveForensics-AI/</i>knolo-core</a><p>다이제스트로 고정한 지식 이미지를 MCP로 붙여 에이전트끼리 지식을 공유하는 오픈 프레임워크</p><div class="rs"><span class="bar"><i style="--w:1.4"></i></span><span class="sv">756</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준이며 막대는 목록 내 최대값 대비. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (12월 21일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-18">12월 18일</time><div><h4><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a></h4><p>12월 20일 호 톱 기사에서 다뤘다. 이후 뉴스 목록에 새 글은 확인하지 못했다.</p></div></li>
+      <li><time datetime="2026-12-17">12월 17일</time><div><h4><a href="https://www.anthropic.com/conjectures">Introducing Claude Conjectures</a></h4><p>이전 호에서 다뤘다. Anthropic에 따르면 지원 신청은 마감 없이 열려 있고 심사는 1월 첫째 주에 시작한다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-17">12월 17일</time><div><h4><a href="https://www.anthropic.com/research/progress-on-flashprove">Progress on FlashProve: New features and improved efficiency</a></h4><p>이전 호에서 다뤘다. 목록에 분류 라벨이 없다.</p></div></li>
+      <li><time datetime="2026-12-15">12월 15일</time><div><h4><a href="https://www.anthropic.com/research/economic-index-december-2026-report">Anthropic Economic Index report: Undercurrents</a><span class="tag">경제</span></h4><p>이전 호에서 다뤘다. 제목만 확인했다.</p></div></li>
+      <li><time datetime="2026-12-10">12월 10일</time><div><h4><a href="https://www.anthropic.com/research/acceleration-in-ai-capabilities">Understanding the acceleration in AI capabilities</a><span class="tag">경제</span></h4><p>연구 목록의 제목만 확인했고 본문은 열람하지 않았다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>이번 호는 확인된 신제품 없음</h3><p>이번 조사에서는 새로 공개된 기기·칩·개발자 도구를 출처로 확인하지 못했다. 억지로 채우지 않는다.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>Python 3.15.3·3.14.11 정기 릴리스</h3><p>python.org 목록에는 두 버전이 모두 12월 8일자로 올라 있다. 3.15 계열의 세 번째 유지보수 릴리스다. 변경 내용은 열람하지 않았다.</p><p class="src"><a href="https://www.python.org/downloads/">python.org</a></p></div>
+      <div><h3>AG-UI, 에이전트와 화면을 잇는 프로토콜</h3><p>ag-ui-protocol/ag-ui가 트렌딩에 올랐다. 에이전트를 프런트엔드 앱에 연결하는 Agent-User Interaction Protocol로 소개되며 스타는 2.3만이다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>Rust 코딩 에이전트 jcode</h3><p>1jehuang/jcode가 트렌딩에 올랐다. 멀티 에이전트 개발 워크플로용 Rust 하네스로 소개되며 스타는 2.3만이다. 상세 내용은 열람하지 않았다.</p><p class="src"><a href="https://github.com/trending">GitHub Trending</a></p></div>
+      <div><h3>모델 출시는 잠잠</h3><p>집계 사이트에는 12월 14일 DeepSeek-V4.1-Flash-1214 이후 새 항목이 보이지 않았다. 반영이 늦을 수 있어 단정하지 않는다.</p><p class="src"><a href="https://llm-stats.com/llm-updates">LLM Stats</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2026년 12월 21일에 웹 검색으로 수집한 보도를 한국어로 정리한 제49호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
