@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base target="_blank">
+<title>데일리 바이트 제61호 (2027-01-02)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="top">
+    <div class="brand"><a href="../index.html" target="_self">데일리 바이트</a><span>AI·개발·신제품 브리핑</span></div>
+    <div class="dateline"><span>2027년 1월 2일 토요일</span><span>제61호</span></div>
+  </div>
+  <nav class="chips" aria-label="섹션 이동">
+    <a href="#models" target="_self">AI 모델</a>
+    <a href="#dev" target="_self">개발자</a>
+    <a href="#claude" target="_self">Claude</a>
+    <a href="#products" target="_self">신제품</a>
+    <a href="#brief" target="_self">단신</a>
+  </nav>
+</header>
+
+<section class="hero" id="models">
+  <article>
+    <h2 id="headline">이틀째 새 모델 공개는 확인되지 않았다: CES 개막(1월 6일)을 앞두고 칩 소식은 루머 단계</h2>
+    <p class="deck">12월 25일 이후 날짜와 출처가 확인되는 새 모델은 찾지 못했다. Anthropic의 연구·뉴스 목록도 지난 호와 같다.</p>
+    <div class="body">
+      <p>오픈 웨이트 모델 검색과 Hugging Face의 최신 목록을 확인했지만, 개인이 올린 미세조정·양자화 모델이 대부분이었고 주요 개발사의 공식 공개는 보이지 않았다. 검색에 걸린 Kimi K3, Arcee Trinity-Large-Thinking 등은 공개 날짜를 확인하지 못해 목록에 넣지 않았다. 미확인.</p>
+      <p>CES 2027은 1월 6~9일 라스베이거스에서 열린다. 사전 보도에는 Intel Nova Lake(Core Ultra Series 4), AMD Zen 6 데스크톱 칩 티저 같은 전망이 있지만, 보도마다 시기가 엇갈리는 루머이고 공식 발표는 아직 없다.</p>
+      <p class="src">출처 <a href="https://huggingface.co/models?sort=created">Hugging Face</a>, <a href="https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html">Notebookcheck</a></p>
+    </div>
+  </article>
+  <aside class="models" aria-label="최근 나온 모델">
+    <h3>최근 나온 모델</h3>
+    <ul>
+      <li><time datetime="2026-12-25">12/25</time><span class="hl">Ling 3.3 Flash<small>InclusionAI · 오픈 웨이트</small></span></li>
+      <li><time datetime="2026-12-24">12/24</time><span>Hy4.1 flash<small>Tencent · 오픈 웨이트</small></span></li>
+      <li><time datetime="2026-12-22">12/22</time><span>Kimi K3.2 Flash<small>Moonshot AI</small></span></li>
+      <li><time datetime="2026-12-22">12/22</time><span>Nemotron Labs Dory 2.0 (4B)<small>NVIDIA · 오픈 웨이트</small></span></li>
+      <li><time datetime="2026-12-21">12/21</time><span>Claude Opus 5.6 · Sonnet 5.6<small>Anthropic</small></span></li>
+    </ul>
+    <p class="src" style="margin-top:12px">출처 <a href="https://llm-stats.com/llm-updates">LLM Stats</a>(이전 호에서 확인한 목록). 12/25 이후 새 항목은 확인하지 못했다.</p>
+  </aside>
+</section>
+
+<section class="sec" id="dev">
+  <div class="rail"><h2>개발자</h2><p>언어 순위, 새 릴리스, 지금 GitHub에서 인기 있는 저장소</p></div>
+  <div class="main">
+    <div class="two">
+      <div><h3>언어 순위: 새 발표 없음</h3><p>이번 조사에서 새 TIOBE 등 순위 발표는 확인하지 못했다. 미확인.</p></div>
+      <div><h3>새 릴리스</h3><ul class="bul"><li>Node.js 27 알파가 나왔고, Node.js는 Node 27부터 연 1회 메이저 릴리스로 바뀐다. 검색 요약 기준으로 27은 2027년 4월 Current, 10월 LTS 예정이며 일정은 바뀔 수 있다. 공식 페이지는 열람하지 않았다. <code>Node.js 27</code></li><li>Python 3.15.3·3.14.11이 최신이라는 2차 보도가 있으나 단일 출처이고 공식 페이지는 확인하지 못했다. <code>Python 3.15.3</code></li></ul><p class="src"><a href="https://infoq.com/news/2026/12/node-27-alpha">InfoQ</a>, <a href="https://nodejs.org/en/blog/announcements/evolving-the-nodejs-release-schedule">Node.js 블로그</a></p></div>
+    </div>
+
+    <h3>GitHub 인기 저장소</h3>
+    <ul class="repos">
+      <li class="repo"><a class="rn" href="https://github.com/firecrawl/firecrawl"><i>firecrawl/</i>firecrawl</a><p>AI 에이전트를 웹 데이터에 연결하는 인프라(트렌딩 페이지 설명 기준)</p><div class="rs"><span class="bar"><i style="--w:100"></i></span><span class="sv">22.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/LadybirdBrowser/ladybird"><i>LadybirdBrowser/</i>ladybird</a><p>독립 웹 브라우저</p><div class="rs"><span class="bar"><i style="--w:32"></i></span><span class="sv">7.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/KeygraphHQ/shannon"><i>KeygraphHQ/</i>shannon</a><p>웹앱·API용 AI 침투 테스트 도구(허가받은 대상에만 사용)</p><div class="rs"><span class="bar"><i style="--w:25"></i></span><span class="sv">5.6만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/soxoj/maigret"><i>soxoj/</i>maigret</a><p>사용자 이름으로 약 3만 개 사이트의 프로필을 모으는 OSINT 도구</p><div class="rs"><span class="bar"><i style="--w:19"></i></span><span class="sv">4.4만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/AlexsJones/llmfit"><i>AlexsJones/</i>llmfit</a><p>내 하드웨어에서 돌아가는 LLM을 찾아 주는 도구</p><div class="rs"><span class="bar"><i style="--w:19"></i></span><span class="sv">4.2만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/OpenBMB/MiniCPM-o"><i>OpenBMB/</i>MiniCPM-o</a><p>보고 듣고 말하면서 생각하고 행동하는 모델</p><div class="rs"><span class="bar"><i style="--w:12"></i></span><span class="sv">2.8만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/google/osv-scanner"><i>google/</i>osv-scanner</a><p>osv.dev 데이터를 쓰는 취약점 스캐너</p><div class="rs"><span class="bar"><i style="--w:6"></i></span><span class="sv">1.3만</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/physicsdolphin/nv-uefi-unlocker"><i>physicsdolphin/</i>nv-uefi-unlocker</a><p>NVIDIA GPU 기능을 푸는 UEFI 프리드라이버 도구(페이지 설명 기준). 오늘 하루 1,564 스타로 트렌딩 1위</p><div class="rs"><span class="bar"><i style="--w:4"></i></span><span class="sv">9.6k</span></div></li>
+      <li class="repo"><a class="rn" href="https://github.com/t8y2/motty"><i>t8y2/</i>motty</a><p>SSH·SFTP·포트 포워딩·VNC/RDP와 AI 어시스턴트를 갖춘 Go 데스크톱 앱</p><div class="rs"><span class="bar"><i style="--w:3"></i></span><span class="sv">6.9k</span></div></li>
+    </ul>
+    <p class="src">스타 수는 트렌딩 페이지 열람 시점 기준. 출처 <a href="https://github.com/trending">GitHub Trending</a></p>
+  </div>
+</section>
+
+<section class="sec" id="claude">
+  <div class="rail"><h2>Claude</h2><p>제품 소식과 anthropic.com/research의 최신 글 (2027년 1월 2일 확인)</p></div>
+  <div class="main">
+    <h3>제품 소식</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-21">12월 21일</time><div><h4><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Claude Opus 5.6·Sonnet 5.6</a></h4><p>뉴스 목록에서 가장 최근의 모델 발표다. 12월 21일 이후 새 항목은 목록에 없다.</p></div></li>
+    </ul>
+    <h3>연구 노트</h3>
+    <ul class="rows">
+      <li><time datetime="2026-12-23">12월 23일</time><div><h4><a href="https://www.anthropic.com/research/tools-for-a-golden-library">Tools for building a golden library for all of mathematics</a><span class="tag">과학</span></h4><p>목록상 가장 최신 글이다. 제목과 날짜만 확인했다.</p></div></li>
+      <li><time datetime="2026-12-22">12월 22일</time><div><h4><a href="https://www.anthropic.com/research/will-claude-discover-dark-matter">Will Claude discover dark matter? No, but it can help (a lot)</a><span class="tag">과학</span></h4><p>제목과 날짜만 확인했다.</p></div></li>
+      <li><time datetime="2026-12-21">12월 21일</time><div><h4><a href="https://www.anthropic.com/research/ai-changing-ai-research">How AI is changing AI research</a></h4><p>12월 21일자 목록에 있는 글로, 이번 호에서 처음 소개한다. 분류 태그는 목록에 표시되지 않았고 본문도 열람하지 않았다.</p></div></li>
+    </ul>
+    <p class="src">전체 목록은 <a href="https://www.anthropic.com/research">anthropic.com/research</a>, 뉴스는 <a href="https://www.anthropic.com/news">anthropic.com/news</a></p>
+  </div>
+</section>
+
+<section class="sec" id="products">
+  <div class="rail"><h2>신제품</h2><p>최근 공개된 기기와 칩</p></div>
+  <div class="main">
+    <div class="trio">
+      <div><h3>CES 2027 직전: 공식 발표 없음</h3><p>쇼는 1월 6~9일이다. Intel Nova Lake, AMD Zen 6 티저, Nvidia의 RTX 5090·5080 단종설 등은 모두 사전 보도와 루머이며 공식 확인은 없다. 다음 주 이후 다룰 예정이다.</p><p class="src"><a href="https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html">Notebookcheck</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="brief" style="border-bottom:0">
+  <div class="rail"><h2>단신</h2><p>짧게 보는 오늘의 소식</p></div>
+  <div class="main">
+    <div class="quad">
+      <div><h3>Claude Conjectures 공개</h3><p>12월 17일자로 「Introducing Claude Conjectures」가 뉴스·연구 목록에 올라 있다. 제목과 날짜만 확인했고 내용은 열람하지 않았다.</p><p class="src"><a href="https://www.anthropic.com/conjectures">Anthropic</a></p></div>
+      <div><h3>Economic Index 12월 자료</h3><p>12월 15일자 「Anthropic Economic Index data release: December 2026」이 연구 목록에 있다. 제목과 날짜만 확인했다.</p><p class="src"><a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">Anthropic</a></p></div>
+      <div><h3>평가자 내부 배치 정책 원칙</h3><p>12월 15일자 「Policy principles for embedding independent evaluators in frontier AI companies」가 뉴스 목록에 있다. 제목과 날짜만 확인했다.</p><p class="src"><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">Anthropic</a></p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>이 브리핑은 2027년 1월 2일에 웹 검색으로 수집한 보도를 한국어로 정리한 제61호입니다. 2차 보도를 인용한 수치도 있으니 중요한 판단 전에는 원문을 확인하세요.</p>
+  <p>GitHub 스타 수와 벤치마크 점수는 보도 또는 개발사 발표 시점의 수치이며 독립 검증을 거치지 않은 것이 있습니다.</p>
+</footer>
+
+</div>
+</body>
+</html>
